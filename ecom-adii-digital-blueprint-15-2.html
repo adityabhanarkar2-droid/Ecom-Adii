@@ -1,0 +1,3207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 Digital Products That Actually Make Money — by Ecom Adii</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<style>
+:root {
+  --bg: #080b10;
+  --surface: #0f1420;
+  --surface2: #161d2e;
+  --border: #1e2a3d;
+  --gold: #f5c842;
+  --gold2: #e8a820;
+  --gold-glow: rgba(245,200,66,0.15);
+  --orange: #ff6b2b;
+  --orange-pale: rgba(255,107,43,0.12);
+  --green: #22c55e;
+  --green-pale: rgba(34,197,94,0.1);
+  --blue: #3b82f6;
+  --blue-pale: rgba(59,130,246,0.1);
+  --purple: #a855f7;
+  --purple-pale: rgba(168,85,247,0.1);
+  --teal: #14b8a6;
+  --teal-pale: rgba(20,184,166,0.1);
+  --text: #e8eaf0;
+  --muted: #6b7590;
+  --white: #ffffff;
+
+  --c1: #ff6b2b; --c1p: rgba(255,107,43,0.1);
+  --c2: #22c55e; --c2p: rgba(34,197,94,0.1);
+  --c3: #3b82f6; --c3p: rgba(59,130,246,0.1);
+  --c4: #a855f7; --c4p: rgba(168,85,247,0.1);
+  --c5: #14b8a6; --c5p: rgba(20,184,166,0.1);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ── FLOATING PARTICLES ── */
+.particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: 0;
+  animation: float-up linear infinite;
+}
+@keyframes float-up {
+  0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.2; }
+  100% { transform: translateY(-100px) translateX(40px); opacity: 0; }
+}
+
+/* ANTI-GRAVITY ELEMENTS */
+@keyframes antigrav {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-12px) rotate(1deg); }
+  75% { transform: translateY(-6px) rotate(-1deg); }
+}
+@keyframes antigrav2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-18px) rotate(-2deg); }
+  66% { transform: translateY(-8px) rotate(1.5deg); }
+}
+@keyframes antigrav3 {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-10px) scale(1.02); }
+}
+
+/* GRID OVERLAY */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(245,200,66,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,200,66,0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── MASTHEAD ── */
+.masthead {
+  background: rgba(8,11,16,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+}
+
+.masthead-logo {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-dot {
+  width: 8px; height: 8px;
+  background: var(--orange);
+  border-radius: 50%;
+  animation: pulse-dot 2s ease infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,107,43,0.5); }
+  50% { box-shadow: 0 0 0 6px rgba(255,107,43,0); }
+}
+
+.masthead-nav {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+.nav-link:hover {
+  color: var(--gold);
+  background: var(--gold-glow);
+  border-color: rgba(245,200,66,0.3);
+}
+
+.masthead-cta {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 8px 18px;
+  background: var(--gold);
+  color: var(--bg);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.masthead-cta:hover {
+  background: var(--gold2);
+  transform: translateY(-1px);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  padding: 120px 40px 100px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero-glow {
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 600px;
+  background: radial-gradient(ellipse, rgba(245,200,66,0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gold-glow);
+  border: 1px solid rgba(245,200,66,0.3);
+  border-radius: 100px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 28px;
+  animation: fadeUp 0.7s ease both;
+}
+
+.badge-star { animation: spin-slow 4s linear infinite; display: inline-block; }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  animation: fadeUp 0.7s 0.1s ease both;
+}
+
+.h1-line1 { display: block; color: var(--text); }
+.h1-line2 { display: block; color: var(--gold); position: relative; }
+
+/* animated underline for h1 */
+.h1-line2::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--orange), var(--gold), transparent);
+  border-radius: 2px;
+  animation: slide-in 1s 0.8s ease both;
+}
+@keyframes slide-in {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 520px;
+  line-height: 1.85;
+  margin-bottom: 36px;
+  animation: fadeUp 0.7s 0.2s ease both;
+  font-weight: 400;
+}
+
+.hero-desc strong { color: var(--text); font-weight: 600; }
+
+.hero-stats {
+  display: flex;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 420px;
+  animation: fadeUp 0.7s 0.3s ease both;
+}
+
+.hero-stat {
+  flex: 1;
+  background: var(--surface);
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.hero-stat-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--gold);
+  display: block;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.hero-stat-lbl {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.creator-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-top: 20px;
+  animation: fadeUp 0.7s 0.35s ease both;
+}
+
+.creator-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--bg);
+  font-family: 'Syne', sans-serif;
+}
+
+.creator-info .creator-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  display: block;
+}
+.creator-info .creator-handle {
+  font-size: 11px;
+  color: var(--gold);
+  display: block;
+}
+
+/* HERO SIDEBAR — TOC */
+.hero-sidebar { animation: fadeUp 0.7s 0.25s ease both; }
+
+.toc-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  animation: antigrav 6s ease-in-out infinite;
+}
+
+.toc-header {
+  padding: 14px 20px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245,200,66,0.05);
+}
+
+.toc-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.toc-item:last-child { border: none; }
+.toc-item:hover { background: rgba(255,255,255,0.03); }
+
+.toc-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  width: 18px;
+  flex-shrink: 0;
+}
+
+.toc-icon { font-size: 16px; flex-shrink: 0; }
+
+.toc-text { flex: 1; }
+.toc-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  display: block;
+  margin-bottom: 1px;
+}
+.toc-sub { font-size: 10px; color: var(--muted); }
+.toc-earn {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* ── SECTION INTRO ── */
+.section-intro {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── CHAPTER DIVIDER ── */
+.chapter-divider {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  padding: 48px 40px 0;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.chapter-glow {
+  position: absolute;
+  top: 0; right: 0;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(60px);
+  opacity: 0.15;
+}
+
+.chapter-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.chapter-meta { display: flex; align-items: center; gap: 20px; }
+
+.chapter-num-big {
+  font-family: 'Syne', sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  opacity: 0.06;
+}
+
+.chapter-info h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 10px;
+  border: 1px solid;
+}
+
+.badge-1 { background: var(--c1p); color: var(--c1); border-color: rgba(255,107,43,0.3); }
+.badge-2 { background: var(--c2p); color: var(--c2); border-color: rgba(34,197,94,0.3); }
+.badge-3 { background: var(--c3p); color: var(--c3); border-color: rgba(59,130,246,0.3); }
+.badge-4 { background: var(--c4p); color: var(--c4); border-color: rgba(168,85,247,0.3); }
+.badge-5 { background: var(--c5p); color: var(--c5); border-color: rgba(20,184,166,0.3); }
+
+.chapter-right { text-align: right; flex-shrink: 0; }
+
+.chapter-earning {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.chapter-earning-lbl {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.earn-1 { color: var(--c1); }
+.earn-2 { color: var(--c2); }
+.earn-3 { color: var(--c3); }
+.earn-4 { color: var(--c4); }
+.earn-5 { color: var(--c5); }
+
+/* ── ARTICLE BODY ── */
+.article-body {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 40px;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 60px;
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+
+.article-main { min-width: 0; }
+.article-sidebar { position: sticky; top: 80px; }
+
+/* INTRO BLOCK */
+.intro-block {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #9aa3be;
+  margin-bottom: 36px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  position: relative;
+}
+.intro-block::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  background: var(--gold);
+  border-radius: 2px 0 0 2px;
+}
+.intro-block strong { color: var(--text); font-weight: 600; }
+
+/* PULL QUOTE */
+.pull-quote {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+.pull-quote p {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1.6;
+}
+
+/* SEC LABEL */
+.sec-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+.sec-label-line { height: 1px; width: 28px; flex-shrink: 0; }
+.sec-label-text {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* METRICS ROW */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.metric-cell {
+  background: var(--surface);
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.metric-val {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.metric-lbl {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.metric-bar {
+  height: 2px;
+  background: var(--border);
+  border-radius: 2px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.metric-fill {
+  height: 100%;
+  border-radius: 2px;
+  animation: barfill 1.4s ease forwards;
+  width: 0;
+}
+
+@keyframes barfill { to { width: var(--w); } }
+
+/* STEPS */
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 32px;
+}
+
+.step-item {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 0;
+}
+
+.step-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--bg);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.step-connector {
+  width: 2px;
+  flex: 1;
+  background: var(--border);
+  margin: 4px 0;
+  min-height: 20px;
+}
+.step-item:last-child .step-connector { display: none; }
+
+.step-content { padding: 0 0 24px 18px; }
+.step-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.3;
+  font-family: 'Syne', sans-serif;
+}
+.step-desc {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+.step-desc ul { margin-top: 8px; padding-left: 18px; }
+.step-desc ul li { margin-bottom: 4px; font-size: 0.85rem; }
+.step-desc strong { color: var(--text); font-weight: 600; }
+
+/* ── COLLAPSIBLE PROMPTS SECTION ── */
+.prompts-section-wrap {
+  margin-bottom: 32px;
+}
+
+.get-prompts-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--bg);
+  border: none;
+  border-radius: 10px;
+  font-family: 'Syne', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.get-prompts-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent, rgba(255,255,255,0.15), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s;
+}
+
+.get-prompts-btn:hover::before { transform: translateX(100%); }
+.get-prompts-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,200,66,0.3); }
+.get-prompts-btn:active { transform: translateY(0); }
+
+.btn-icon { font-size: 18px; animation: antigrav3 3s ease-in-out infinite; }
+.btn-arrow { font-size: 14px; transition: transform 0.3s; }
+.get-prompts-btn.open .btn-arrow { transform: rotate(180deg); }
+
+/* PROMPTS CONTAINER */
+.prompts-container {
+  display: none;
+  margin-top: 16px;
+  animation: slideDown 0.4s ease both;
+}
+
+.prompts-container.open { display: block; }
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* PROMPT CATEGORY TABS */
+.prompt-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.prompt-tab {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  transition: all 0.2s;
+}
+.prompt-tab.active, .prompt-tab:hover {
+  background: var(--gold-glow);
+  border-color: rgba(245,200,66,0.3);
+  color: var(--gold);
+}
+
+.prompt-category { display: none; }
+.prompt-category.active { display: flex; flex-direction: column; gap: 14px; }
+
+/* PROMPT BLOCK */
+.prompt-block {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.prompt-block:hover {
+  border-color: rgba(245,200,66,0.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.prompt-header {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+
+.prompt-title-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.prompt-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.prompt-name {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s;
+}
+.copy-btn:hover { background: var(--gold-glow); border-color: rgba(245,200,66,0.4); color: var(--gold); }
+.copy-btn.done { background: rgba(34,197,94,0.15); border-color: rgba(34,197,94,0.4); color: var(--green); }
+
+.prompt-purpose {
+  padding: 10px 16px;
+  font-size: 12px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  font-style: italic;
+}
+
+.prompt-body {
+  padding: 18px 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: #7a8299;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.prompt-variable {
+  background: rgba(245,200,66,0.15);
+  color: var(--gold);
+  border-radius: 3px;
+  padding: 0 4px;
+  font-weight: 500;
+}
+
+/* INSIDER BOX */
+.insider-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 32px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+.insider-box::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(ellipse, rgba(245,200,66,0.08), transparent 70%);
+  pointer-events: none;
+}
+
+.insider-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.insider-label::before {
+  content: '';
+  width: 18px; height: 1px;
+  background: var(--gold);
+}
+
+.insider-box h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+.insider-box p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+.insider-box p strong { color: var(--gold); }
+
+/* PRO TIPS */
+.pro-tips {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.pro-tip {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  padding: 14px;
+  border-radius: 8px;
+}
+.pro-tip-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+.pro-tip p { font-size: 0.85rem; color: var(--muted); line-height: 1.7; }
+.pro-tip p strong { color: var(--text); }
+
+/* SIDEBAR CARDS */
+.sidebar-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.sidebar-card-header {
+  padding: 12px 16px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+.sidebar-card-body { padding: 16px; }
+
+.platform-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+.platform-item:last-child { border: none; }
+.platform-name { font-size: 13px; font-weight: 600; color: var(--text); }
+.platform-fee { font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+.platform-tag {
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 100px;
+  letter-spacing: 0.5px;
+}
+.ptag-best { background: var(--c2p); color: var(--c2); }
+.ptag-global { background: var(--c3p); color: var(--c3); }
+.ptag-india { background: var(--gold-glow); color: var(--gold); }
+
+.checklist { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.checklist li::before {
+  content: '✓';
+  font-weight: 700;
+  font-size: 10px;
+  color: var(--green);
+  background: var(--c2p);
+  width: 18px; height: 18px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* INCOME TABLE */
+.income-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+.income-table th {
+  background: var(--surface2);
+  color: var(--muted);
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border);
+}
+.income-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  vertical-align: top;
+}
+.income-table tr:last-child td { border: none; }
+.income-table td:last-child { color: var(--gold); font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+
+/* COMPARISON TABLE */
+.comparison-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 14px 0; }
+.comparison-table th { background: var(--surface2); color: var(--text); padding: 10px 12px; text-align: left; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; border-bottom: 1px solid var(--border); }
+.comparison-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--muted); }
+.comparison-table tr:last-child td { border: none; }
+.yes-cell { color: var(--green); font-weight: 700; }
+.no-cell { color: var(--border); }
+
+/* FORMULA BOX */
+.formula-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 18px 0;
+  text-align: center;
+}
+.formula { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.formula-lbl { font-size: 9px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+
+/* WARNING BOX */
+.warning-box {
+  background: rgba(245,200,66,0.06);
+  border: 1px solid rgba(245,200,66,0.2);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 14px 18px;
+  margin: 18px 0;
+  font-size: 13px;
+  color: #a89050;
+  line-height: 1.65;
+}
+.warning-box strong { color: var(--gold); }
+
+/* TOOLS GRID */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.tool-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+.tool-item:hover { border-color: rgba(245,200,66,0.3); }
+.tool-emoji { font-size: 22px; margin-bottom: 6px; display: block; animation: antigrav2 4s ease-in-out infinite; }
+.tool-name { font-size: 12px; font-weight: 700; color: var(--text); display: block; margin-bottom: 3px; }
+.tool-desc { font-size: 10px; color: var(--muted); }
+
+/* INCOME STRIP */
+.income-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 16px 0;
+}
+.income-bar-item { display: flex; flex-direction: column; gap: 5px; }
+.income-bar-label { display: flex; justify-content: space-between; font-size: 12px; }
+.income-bar-name { color: var(--text); font-weight: 600; }
+.income-bar-val { font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+.income-bar-bg { height: 6px; background: var(--surface2); border-radius: 3px; overflow: hidden; }
+.income-fill {
+  height: 100%;
+  border-radius: 3px;
+  animation: barfill 1.4s ease forwards;
+  width: 0;
+}
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 70px 40px 0;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.footer-glow {
+  position: absolute;
+  bottom: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 600px; height: 300px;
+  background: radial-gradient(ellipse, rgba(245,200,66,0.06), transparent 70%);
+  pointer-events: none;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid var(--border);
+}
+
+.footer-logo {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--gold);
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.footer-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+/* IG LINK IN FOOTER */
+.footer-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  animation: antigrav3 4s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+.footer-ig::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent, rgba(255,255,255,0.15), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s;
+}
+.footer-ig:hover::before { transform: translateX(100%); }
+.footer-ig:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(220,39,67,0.4);
+}
+.ig-icon { font-size: 20px; }
+.ig-text { display: flex; flex-direction: column; line-height: 1.2; }
+.ig-handle { font-size: 14px; font-weight: 800; }
+.ig-follow { font-size: 10px; font-weight: 400; opacity: 0.85; }
+
+/* INSTAGRAM FLOATING BADGE */
+.ig-floating-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.ig-follower-count {
+  font-size: 12px;
+  color: var(--muted);
+}
+.ig-follower-count span { color: var(--text); font-weight: 700; }
+
+.footer-col-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.15s;
+}
+.footer-links a:hover { color: var(--text); }
+
+.footer-bottom {
+  max-width: 1100px;
+  margin: 24px auto 0;
+  padding: 0 0 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* SCROLL TO TOP */
+.scroll-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 44px;
+  height: 44px;
+  background: var(--gold);
+  color: var(--bg);
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  z-index: 400;
+  opacity: 0;
+  transform: translateY(10px);
+  box-shadow: 0 4px 20px rgba(245,200,66,0.4);
+}
+.scroll-top.visible { opacity: 1; transform: translateY(0); }
+.scroll-top:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(245,200,66,0.5); }
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-sidebar { display: none; }
+  .article-body { grid-template-columns: 1fr; }
+  .article-sidebar { position: static; }
+  .chapter-inner { flex-direction: column; gap: 14px; }
+  .chapter-right { text-align: left; }
+  .metrics-row { grid-template-columns: repeat(2, 1fr); }
+  .footer-inner { grid-template-columns: 1fr; gap: 30px; }
+  .masthead-nav { display: none; }
+  .hero { padding: 80px 24px 60px; }
+  .article-body { padding: 36px 24px; }
+  .chapter-divider { padding: 36px 24px 0; }
+  .masthead { padding: 0 20px; }
+}
+
+@media (max-width: 600px) {
+  .metrics-row { grid-template-columns: 1fr 1fr; }
+  .tools-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-stats { flex-direction: column; }
+}
+
+/* ── HOVER ANIMATIONS ── */
+.toc-card,.sidebar-card,.insider-box,.prompt-block{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.toc-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 20px rgba(245,200,66,.1)}
+.sidebar-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.45)}
+.insider-box:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.prompt-block:hover{transform:translateY(-3px);border-color:rgba(245,200,66,.3)!important;box-shadow:0 12px 32px rgba(0,0,0,.4)!important}
+.toc-item{transition:background .2s ease,padding-left .2s ease}
+.toc-item:hover{background:rgba(245,200,66,.05)!important;padding-left:24px}
+.toc-item:hover .toc-title{color:var(--gold)}
+.metric-cell{transition:transform .2s ease}
+.metric-cell:hover{transform:translateY(-2px)}
+.step-circle{transition:transform .2s ease,box-shadow .2s ease}
+.step-item:hover .step-circle{transform:scale(1.12);box-shadow:0 0 16px currentColor}
+.pro-tip{transition:transform .2s ease}
+.pro-tip:hover{transform:translateX(4px)}
+.get-prompts-btn{transition:transform .2s ease,box-shadow .2s ease!important}
+.get-prompts-btn:hover{transform:translateY(-2px)!important;box-shadow:0 10px 28px rgba(245,200,66,.3)!important}
+.creator-badge:hover{transform:translateY(-2px)}
+.scroll-top:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(245,200,66,.3)}
+.footer-links a:hover{color:var(--gold)!important;padding-left:6px}
+.checklist li:hover{color:var(--gold);transform:translateX(4px)}
+
+/* ══════════════════════════════════
+   PAYWALL SYSTEM
+   ══════════════════════════════════ */
+
+/* Preview badge */
+.preview-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,107,43,.12);border:1px solid rgba(255,107,43,.3);border-radius:100px;padding:5px 14px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
+
+/* Locked content wrapper */
+#locked-content{position:relative}
+#locked-content::after{content:'';position:fixed;bottom:0;left:0;right:0;height:55vh;background:linear-gradient(to bottom,transparent 0%,rgba(8,11,16,.88) 45%,rgba(8,11,16,.99) 100%);pointer-events:none;z-index:50}
+#locked-content.unlocked::after{display:none!important}
+
+/* Blur on locked sections */
+.locked-blur{filter:blur(5px);user-select:none;pointer-events:none;opacity:.45;transition:filter .4s,opacity .4s}
+.unlocked .locked-blur{filter:none;user-select:auto;pointer-events:auto;opacity:1}
+
+/* Prompt lock overlay */
+.prompt-locked-msg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:32px 20px;text-align:center;background:rgba(8,11,16,.7);border:1px solid rgba(245,200,66,.15);border-radius:12px;margin-top:12px}
+.prompt-locked-msg .lock-icon{font-size:28px}
+.prompt-locked-msg p{font-size:.88rem;color:var(--muted);line-height:1.6;max-width:280px}
+.prompt-locked-msg button{padding:11px 22px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#080b10;border:none;border-radius:9px;font-family:'Syne','Arial Black',sans-serif;font-size:.9rem;font-weight:800;cursor:pointer;box-shadow:0 4px 16px rgba(245,200,66,.3);transition:transform .2s}
+.prompt-locked-msg button:hover{transform:translateY(-2px)}
+
+/* Paywall bar */
+#paywall-bar{position:fixed;bottom:0;left:0;right:0;z-index:200;background:rgba(8,11,16,.97);backdrop-filter:blur(20px);border-top:1px solid rgba(245,200,66,.2);padding:16px 20px 28px;display:flex;flex-direction:column;align-items:center;gap:10px;box-shadow:0 -20px 60px rgba(0,0,0,.7);transform:translateY(100%);transition:transform .4s ease}
+#paywall-bar.visible{transform:translateY(0)}
+.paywall-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.paywall-text{font-family:'Syne','Arial Black',sans-serif;font-size:.95rem;font-weight:700;color:var(--text);text-align:center;line-height:1.35}
+.paywall-text span{color:var(--gold)}
+.paywall-btn{width:100%;max-width:400px;padding:15px 24px;background:linear-gradient(135deg,var(--gold) 0%,var(--gold2) 100%);color:#080b10;border:none;border-radius:12px;font-family:'Syne','Arial Black',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 6px 24px rgba(245,200,66,.35);transition:transform .2s,box-shadow .2s}
+.paywall-btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(245,200,66,.45)}
+.paywall-price{background:rgba(8,11,16,.3);padding:3px 10px;border-radius:6px}
+.paywall-trust{font-size:11px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+/* Modal */
+#pay-modal{position:fixed;inset:0;z-index:500;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+#pay-modal.open{opacity:1;pointer-events:all}
+.modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);cursor:pointer}
+.modal-box{position:relative;z-index:1;background:var(--surface);border:1px solid rgba(245,200,66,.2);border-radius:20px;padding:32px 28px;max-width:390px;width:100%;box-shadow:0 24px 80px rgba(0,0,0,.7);transform:translateY(20px) scale(.97);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+#pay-modal.open .modal-box{transform:translateY(0) scale(1)}
+.modal-x{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.06);border:none;color:var(--muted);width:30px;height:30px;border-radius:8px;cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.modal-x:hover{background:rgba(255,255,255,.12);color:var(--text)}
+.modal-ico{width:52px;height:52px;background:rgba(245,200,66,.1);border:1px solid rgba(245,200,66,.2);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
+.modal-ttl{font-family:'Syne','Arial Black',sans-serif;font-size:1.35rem;font-weight:800;color:var(--text);margin-bottom:6px}
+.modal-sub{font-size:.88rem;color:var(--muted);margin-bottom:20px;line-height:1.6}
+.modal-list{background:rgba(245,200,66,.04);border:1px solid rgba(245,200,66,.1);border-radius:10px;padding:14px 16px;margin-bottom:20px}
+.modal-list-ttl{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.modal-list ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+.modal-list ul li{font-size:.84rem;color:var(--text);display:flex;align-items:center;gap:8px}
+.modal-list ul li::before{content:'✓';color:var(--gold);font-weight:700;flex-shrink:0}
+.modal-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:18px}
+.modal-price{font-family:'Syne','Arial Black',sans-serif;font-size:2.2rem;font-weight:800;color:var(--gold);line-height:1}
+.modal-strike{font-size:.95rem;color:var(--muted);text-decoration:line-through}
+.modal-off{font-size:11px;font-weight:700;background:rgba(34,197,94,.15);color:#22c55e;padding:3px 8px;border-radius:6px;border:1px solid rgba(34,197,94,.25)}
+.modal-pay-btn{width:100%;padding:15px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#080b10;border:none;border-radius:12px;font-family:'Syne','Arial Black',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(245,200,66,.3);transition:transform .2s,box-shadow .2s}
+.modal-pay-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(245,200,66,.4)}
+.modal-secure{text-align:center;font-size:11px;color:var(--muted);margin-top:10px}
+
+/* Success screen */
+#success-screen{position:fixed;inset:0;z-index:600;background:rgba(8,11,16,.98);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;opacity:0;pointer-events:none;transition:opacity .4s;padding:24px;text-align:center}
+#success-screen.open{opacity:1;pointer-events:all}
+.success-ico{width:76px;height:76px;border-radius:50%;background:rgba(34,197,94,.15);border:2px solid rgba(34,197,94,.4);display:flex;align-items:center;justify-content:center;font-size:38px;animation:spop .6s cubic-bezier(.23,1,.32,1) both}
+@keyframes spop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+.success-ttl{font-family:'Syne','Arial Black',sans-serif;font-size:1.7rem;font-weight:800;color:var(--text)}
+.success-sub{color:var(--muted);font-size:.9rem;max-width:280px;line-height:1.6}
+.success-btn{padding:14px 30px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#080b10;border:none;border-radius:10px;font-family:'Syne','Arial Black',sans-serif;font-size:.95rem;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(245,200,66,.3);transition:transform .2s}
+.success-btn:hover{transform:translateY(-2px)}
+/* AUTH MODAL */
+#auth-modal{position:fixed;inset:0;z-index:500;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+#auth-modal.open{opacity:1;pointer-events:all}
+.auth-tabs{display:flex;gap:0;margin-bottom:20px;background:rgba(255,255,255,.05);border-radius:10px;padding:4px}
+.auth-tab{flex:1;padding:9px;border:none;background:none;color:var(--muted);font-family:'Syne',sans-serif;font-size:.88rem;font-weight:700;border-radius:7px;cursor:pointer;transition:background .2s,color .2s}
+.auth-tab.active{background:var(--gold);color:#080b10}
+.auth-field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.auth-field label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.auth-field input{padding:12px 14px;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:9px;color:var(--text);font-size:.9rem;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
+.auth-field input:focus{border-color:rgba(245,200,66,.4)}
+.auth-err{font-size:.83rem;color:#f87171;min-height:18px;margin-bottom:10px;line-height:1.4}
+.auth-important-note{margin-top:6px;padding:7px 10px;background:rgba(245,200,66,0.10);border:1px solid rgba(245,200,66,0.35);border-radius:6px;font-size:.78rem;color:#f5c842;line-height:1.5}
+.auth-important-note strong{font-weight:700}
+.auth-remember-note{margin-top:6px;padding:7px 10px;background:rgba(59,130,246,0.10);border:1px solid rgba(59,130,246,0.30);border-radius:6px;font-size:.78rem;color:#93c5fd;line-height:1.5}
+.auth-switch{text-align:center;font-size:.83rem;color:var(--muted);margin-top:14px}
+.auth-switch span{color:var(--gold);cursor:pointer;font-weight:700;text-decoration:underline}
+
+/* USER TOPBAR */
+#user-topbar{display:none;position:fixed;top:0;left:0;right:0;z-index:300;background:rgba(8,11,16,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(245,200,66,.15);padding:10px 20px;align-items:center;justify-content:space-between;font-size:.85rem}
+#user-topbar-name{color:var(--text);font-weight:600}
+#user-topbar button{padding:6px 14px;background:rgba(255,255,255,.07);border:1px solid var(--border);border-radius:7px;color:var(--muted);font-size:.8rem;cursor:pointer;transition:background .2s}
+#user-topbar button:hover{background:rgba(255,255,255,.12)}
+
+</style>
+</head>
+<body>
+
+<!-- PARTICLES -->
+<div class="particles" id="particles"></div>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- ── MASTHEAD ── -->
+<header class="masthead">
+  <div class="masthead-logo">
+    <div class="logo-dot"></div>
+    Digital Products Guide
+  </div>
+  <nav class="masthead-nav">
+    <a href="#ch1" class="nav-link">AI Prompts</a>
+    <a href="#ch2" class="nav-link">eBooks</a>
+    <a href="#ch3" class="nav-link">Online Courses</a>
+    <a href="#ch4" class="nav-link">Templates</a>
+    <a href="#ch5" class="nav-link">Notion + AI</a>
+  </nav>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="preview-badge">👁 Free Preview — Chapter 1 Intro Only</div>
+      <div class="hero-badge">
+        <span class="badge-star">★</span>
+        2026 Edition · India-Focused Guide
+      </div>
+
+      <h1>
+        <span class="h1-line1">5 Digital Products</span>
+        <span class="h1-line2">That Actually Make Money</span>
+      </h1>
+
+      <p class="hero-desc">
+        A no-nonsense breakdown of the <strong>most profitable digital products in 2026</strong> — with step-by-step guides, Indian market pricing, AI prompts, and real income projections. Designed specifically for Indian creators and entrepreneurs.
+      </p>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">₹10Lac+</span>
+          <span class="hero-stat-lbl">Top Earners/Month</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">90%</span>
+          <span class="hero-stat-lbl">Profit Margin</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">5</span>
+          <span class="hero-stat-lbl">Products Covered</span>
+        </div>
+      </div>
+
+      <div class="creator-badge">
+        <div class="creator-avatar">EA</div>
+        <div class="creator-info">
+          <span class="creator-name">Ecom Adii</span>
+          <span class="creator-handle">@ecomadii on Instagram</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-sidebar">
+      <div class="toc-card">
+        <div class="toc-header">📋 Contents</div>
+        <a href="#ch1" class="toc-item">
+          <span class="toc-num">01</span>
+          <span class="toc-icon">🤖</span>
+          <span class="toc-text">
+            <span class="toc-title">AI Prompt Packs</span>
+            <span class="toc-sub">Fastest to launch</span>
+          </span>
+          <span class="toc-earn earn-1">₹40K–2.5L/mo</span>
+        </a>
+        <a href="#ch2" class="toc-item">
+          <span class="toc-num">02</span>
+          <span class="toc-icon">📚</span>
+          <span class="toc-text">
+            <span class="toc-title">eBooks</span>
+            <span class="toc-sub">Evergreen income</span>
+          </span>
+          <span class="toc-earn earn-2">₹66K–6.6L/mo</span>
+        </a>
+        <a href="#ch3" class="toc-item">
+          <span class="toc-num">03</span>
+          <span class="toc-icon">🎓</span>
+          <span class="toc-text">
+            <span class="toc-title">Online Courses</span>
+            <span class="toc-sub">Highest ticket</span>
+          </span>
+          <span class="toc-earn earn-3">₹1.6L–16L/mo</span>
+        </a>
+        <a href="#ch4" class="toc-item">
+          <span class="toc-num">04</span>
+          <span class="toc-icon">📋</span>
+          <span class="toc-text">
+            <span class="toc-title">Templates</span>
+            <span class="toc-sub">True passive income</span>
+          </span>
+          <span class="toc-earn earn-4">₹25K–3.3L/mo</span>
+        </a>
+        <a href="#ch5" class="toc-item">
+          <span class="toc-num">05</span>
+          <span class="toc-icon">⚡</span>
+          <span class="toc-text">
+            <span class="toc-title">Notion + AI Systems</span>
+            <span class="toc-sub">2026's hot category</span>
+          </span>
+          <span class="toc-earn earn-5">₹50K–5.8L/mo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CHAPTER 1 — AI PROMPT PACKS                -->
+<!-- ════════════════════════════════════════════ -->
+<div id="ch1">
+<div class="chapter-divider reveal">
+  <div class="chapter-glow" style="background:var(--c1)"></div>
+  <div class="chapter-inner">
+    <div class="chapter-meta">
+      <div class="chapter-num-big" style="color:var(--c1)">01</div>
+      <div class="chapter-info">
+        <div class="badge badge-1">⚡ Trending #1 in 2026</div>
+        <h2>AI Prompt Packs</h2>
+      </div>
+    </div>
+    <div class="chapter-right">
+      <div class="chapter-earning earn-1">₹40,000 – ₹2,50,000</div>
+      <div class="chapter-earning-lbl">Per Month Potential</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body">
+<div class="article-main">
+
+  <div class="intro-block reveal">
+    AI Prompt Packs are curated collections of tested instructions for AI tools like ChatGPT, Claude, or Midjourney. You write the prompts, package them into a PDF or Notion doc, and sell them to buyers who want better results from AI but don't know how to write good prompts. <strong>Zero inventory. Zero shipping. Near-zero cost to produce.</strong> The entire business model is about bridging the gap between people who understand AI and people who want to use it effectively.
+  </div>
+
+  <div id="locked-content">
+<div class="pull-quote reveal locked-blur">
+    <p>"A niche-specific prompt pack — like '50 AI Prompts for Indian CA Firms' — will always outsell a generic '1000 ChatGPT Prompts' pack. Specificity is the product."</p>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c1)"></div>
+    <span class="sec-label-text">Key Metrics</span>
+  </div>
+
+  <div class="metrics-row reveal">
+    <div class="metric-cell">
+      <div class="metric-val earn-1">2–5 Days</div>
+      <div class="metric-lbl">Time to Create</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c1);--w:30%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-1">₹400–₹4,000</div>
+      <div class="metric-lbl">Price Per Pack</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c1);--w:35%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-1">95%+</div>
+      <div class="metric-lbl">Profit Margin</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c1);--w:95%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-1">Very Low</div>
+      <div class="metric-lbl">Difficulty Level</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c1);--w:15%"></div></div>
+    </div>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c1)"></div>
+    <span class="sec-label-text">Step-by-Step Creation Guide</span>
+  </div>
+
+  <div class="steps-container reveal">
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">1</div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">Choose a Hyper-Specific Niche</div>
+        <div class="step-desc">Generic prompt packs fail. Your pack needs to serve one specific type of person solving one specific problem. Before picking your niche, ask: <em>who is paying for AI tools but getting bad results?</em>
+          <ul>
+            <li><strong>Wrong:</strong> "100 ChatGPT Prompts for Everyone"</li>
+            <li><strong>Right:</strong> "60 ChatGPT Prompts for Shopify Store Owners"</li>
+            <li><strong>Best:</strong> "40 AI Prompts for Indian Real Estate Agents to Write Property Listings"</li>
+          </ul>
+          Research niches on Reddit, Facebook Groups, and LinkedIn — find professionals complaining that AI gives them garbage outputs. That's your market.
+        </div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">2</div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">Validate Demand Before Building</div>
+        <div class="step-desc">Post on Twitter/X or LinkedIn: "I'm building a prompt pack for [niche]. What's the #1 task you wish AI could do better for you?" If you get 10+ replies or DMs — build it. Also check Gumroad, Etsy, and PromptBase for similar packs. Competing products = proven demand.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">3</div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">Write & Rigorously Test Every Prompt</div>
+        <div class="step-desc">Write each prompt, then test it 3–5 times in ChatGPT and Claude. A good prompt structure includes:
+          <ul>
+            <li><strong>Role:</strong> "Act as a senior [role]..."</li>
+            <li><strong>Context:</strong> "I am a [who the user is]..."</li>
+            <li><strong>Task:</strong> Clear, specific instruction</li>
+            <li><strong>Format:</strong> "Respond in bullet points / table / 500 words..."</li>
+            <li><strong>Constraints:</strong> "Avoid jargon. Keep it under 200 words."</li>
+          </ul>
+          Only include prompts that consistently produce great output. Quality over quantity — 30 killer prompts beats 200 mediocre ones.
+        </div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">4</div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">Package Professionally in Canva or Notion</div>
+        <div class="step-desc">Your packaging is half the product. A well-designed PDF with a professional cover, clear categories, and example outputs looks worth ₹2,400. A plain text file looks worth ₹0. Use Canva's free templates to create: Cover page, category dividers, each prompt with its description and an example output screenshot, and a "How to Use This Pack" guide page.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">5</div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">List on Multiple Platforms Simultaneously</div>
+        <div class="step-desc">Don't pick one platform — list everywhere on day one. Each platform has different traffic. <strong>Gumroad</strong> (best for direct sales + social sharing), <strong>Etsy</strong> (search traffic, especially from US/UK), <strong>PromptBase</strong> (prompt-specific marketplace), your own website via Gumroad embed. Price ₹750–₹2,400 for a starter pack; ₹2,400–₹6,500 for a pro comprehensive pack.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left">
+        <div class="step-circle" style="background:var(--c1)">6</div>
+      </div>
+      <div class="step-content">
+        <div class="step-title">Drive Traffic via Content Marketing</div>
+        <div class="step-desc">Create content that demonstrates the prompts working — screen recordings, before/after comparisons, or "Watch ChatGPT write this in 30 seconds" videos. Post on Instagram Reels, YouTube Shorts, and LinkedIn. The content IS the marketing for this product. One viral Reel can sell 100+ copies in a day.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROMPTS SECTION -->
+  <div class="prompts-section-wrap reveal">
+    <button class="get-prompts-btn" onclick="togglePrompts(this, 'prompts-ch1')">
+      <span class="btn-icon">🤖</span>
+      Get AI Prompts to Build Your Prompt Pack
+      <span class="btn-arrow">▼</span>
+    </button>
+    <div class="prompts-container" id="prompts-ch1">
+      <div class="prompt-tabs">
+        <div class="prompt-tab active" onclick="switchTab(this, 'ch1-t1')">Build & Research</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch1-t2')">Copywriting</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch1-t3')">Marketing</div>
+      </div>
+      <div class="prompt-category active" id="ch1-t1">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 01</span>
+              <span class="prompt-name" style="color:var(--c1)">Full Prompt Pack Blueprint Generator</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Generates a complete, sellable prompt pack structure — niche validation, all prompt titles, categories, and descriptions.</div>
+          <div class="prompt-body">You are an expert digital product creator specializing in AI prompt packs. I want to create and sell a premium prompt pack. Help me build a complete blueprint for it.
+
+TARGET NICHE: <span class="prompt-variable">[e.g., Indian freelance graphic designers, Shopify sellers, Instagram coaches]</span>
+TARGET BUYER'S BIGGEST PROBLEM WITH AI: <span class="prompt-variable">[what frustrates them about using ChatGPT/Claude]</span>
+PRICE POINT I WANT TO CHARGE: <span class="prompt-variable">[₹999 / ₹1999 / ₹3999]</span>
+
+Give me the complete pack blueprint:
+
+1. PACK NAME: A compelling, specific product name (not generic)
+2. HOOK LINE: One sentence that instantly communicates the value
+3. WHAT'S INCLUDED: Full breakdown of sections/categories
+4. PROMPT LIST: 30 specific prompt titles (organized into 5 categories of 6 prompts each)
+   — For each prompt: Title, what it does, which AI tool it's best for
+5. BONUS ELEMENTS: 3 bonus items to add (templates, checklists, guides) that increase perceived value
+6. PACKAGING PLAN: How to structure the Canva/Notion design for maximum perceived value
+7. INDIA-SPECIFIC ANGLE: How to position this specifically for Indian buyers (local context, examples, use cases)</div>
+        </div>
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 02</span>
+              <span class="prompt-name" style="color:var(--c1)">Niche Validation Research Prompt</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Validates your niche before you spend time building the product — tells you if people will actually buy.</div>
+          <div class="prompt-body">You are a market research expert. I'm thinking of creating an AI prompt pack for the following niche. Help me validate whether it's a good business opportunity.
+
+NICHE: <span class="prompt-variable">[describe the specific niche]</span>
+GEOGRAPHY: India (primarily Hindi-speaking states + metro cities)
+
+Analyze the following:
+
+1. DEMAND SIGNALS: What evidence exists that this niche is actively searching for AI solutions? Where can I find them online?
+2. BUYER ABILITY: Can these people afford ₹999–₹3,999 for a digital product? What's their income profile?
+3. COMPETITION ANALYSIS: Are there existing prompt packs for this niche? What are their weaknesses?
+4. PLATFORM FIT: Which platform (Gumroad, Etsy, Instagram DMs, Instamojo) is best to reach and sell to this niche in India?
+5. VALIDATION TEST: Write me an exact social media post I can post TODAY to test demand before I build anything
+6. GO / NO-GO: Give me a clear recommendation on whether I should build this pack or pivot</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch1-t2">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 03</span>
+              <span class="prompt-name" style="color:var(--c1)">Gumroad Product Page Copy (India)</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Writes a complete, conversion-optimized Gumroad product listing in English that resonates with Indian buyers.</div>
+          <div class="prompt-body">You are a conversion copywriter who specializes in selling digital products to Indian audiences on platforms like Gumroad and Instamojo.
+
+Write a complete product page for my AI Prompt Pack:
+
+PACK NAME: <span class="prompt-variable">[name]</span>
+TARGET BUYER: <span class="prompt-variable">[describe them — job, problems, goals]</span>
+WHAT'S INSIDE: <span class="prompt-variable">[list the main categories/prompts]</span>
+PRICE: <span class="prompt-variable">[₹ amount]</span>
+KEY TRANSFORMATION: <span class="prompt-variable">[what does their work look like AFTER using these prompts?]</span>
+
+Deliver:
+• HEADLINE: Bold, specific, result-focused
+• SUBHEADLINE: One sentence elaborating the headline
+• 5 BENEFIT BULLETS: Focus on outcomes, not features. Start with a strong verb.
+• WHAT'S INCLUDED: Full breakdown of every section with prompt count
+• WHO THIS IS FOR: Specific description (3 sentences — make them feel seen)
+• WHO THIS IS NOT FOR: Honest filter (builds trust, reduces refunds)
+• FAQ: 4 questions the Indian buyer is thinking (include "Is this in Hindi?" and "Will this work on free ChatGPT?")
+• CTA: Strong, specific call-to-action
+
+Write in clear, professional English. Avoid overly salesy language — Indian buyers are smart and distrust hype.</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch1-t3">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 04</span>
+              <span class="prompt-name" style="color:var(--c1)">Instagram Reel Script Generator</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates 3 viral Reel scripts that demonstrate your prompts and drive traffic to your product page.</div>
+          <div class="prompt-body">You are a viral content strategist who creates Instagram Reels scripts for Indian digital product creators.
+
+Create 3 viral Reel scripts to promote my AI Prompt Pack:
+
+PRODUCT: <span class="prompt-variable">[name of pack]</span>
+BEST PROMPT IN THE PACK: <span class="prompt-variable">[describe your most impressive prompt and what it does]</span>
+TARGET AUDIENCE: <span class="prompt-variable">[who you're trying to reach]</span>
+
+For EACH Reel script, provide:
+• HOOK (First 3 seconds — the scroll-stopping opening line)
+• BODY (15–25 seconds — the demonstration or story)
+• CALL TO ACTION (Last 3 seconds — what to do next)
+• CAPTION (Full Instagram caption with relevant hashtags for Indian audience)
+• THUMBNAIL TEXT (Text to overlay on the thumbnail)
+
+Make the scripts feel authentic, not scripted. Indian audiences can tell the difference. Each script should stand alone as valuable content even if they never buy.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insider-box reveal locked-blur">
+    <div class="insider-label">India-Specific Insight</div>
+    <h4>Why Indian Buyers Are a Goldmine for Prompt Packs in 2026</h4>
+    <p>India now has the world's largest ChatGPT user base, but most Indian professionals — CAs, lawyers, real estate agents, teachers, marketers — are using AI with terrible results because they don't know how to write prompts. This creates a massive gap. A pack specifically designed for <strong>"Indian HR Professionals"</strong> or <strong>"CA Firms filing GST returns"</strong> will massively outperform any generic pack. Use Indian examples, Indian contexts, Indian industry terminology — and price it in rupees on Instamojo or Gumroad.</p>
+    <div class="pro-tips">
+      <div class="pro-tip"><span class="pro-tip-icon">🎯</span><p><strong>Sell in Rupees, Think in Dollars:</strong> A ₹1,999 price tag feels affordable to Indian buyers (~$24) but converts to a real income. At 50 sales/month, that's ₹99,950 — nearly ₹1 lakh/month from one product. This is completely achievable for a targeted niche pack.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">🔄</span><p><strong>WhatsApp is Your Distribution Channel:</strong> Indian buyers trust WhatsApp more than email. Build a WhatsApp community of 200–500 people in your niche, demonstrate value daily, then launch your prompt pack to them. Conversion rates in warm WhatsApp groups are 3–5x higher than cold social media traffic.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">📱</span><p><strong>LinkedIn Works Exceptionally Well for B2B Prompts:</strong> If your prompt pack targets Indian professionals (HR, marketing, finance, legal), LinkedIn posts get massive organic reach in India right now. Post a "before and after" using your prompts — one viral post can drive 300–500 product page visits in 48 hours.</p></div>
+    </div>
+  </div>
+
+</div>
+<div class="article-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Top Niches for India</div>
+    <div class="sidebar-card-body">
+      <ul class="checklist">
+        <li>Indian CA & Finance Professionals</li>
+        <li>D2C Brand Marketers</li>
+        <li>Real Estate Agents</li>
+        <li>Instagram Content Creators</li>
+        <li>College Students (UPSC, MBA)</li>
+        <li>HR & Recruitment Teams</li>
+        <li>Freelance Copywriters</li>
+        <li>EdTech Course Creators</li>
+      </ul>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">India Revenue Projections</div>
+    <div class="sidebar-card-body" style="padding:0">
+      <table class="income-table">
+        <tr><th>Pack Type</th><th>Price</th><th>Sales</th><th>Revenue</th></tr>
+        <tr><td>Starter Pack</td><td>₹749</td><td>30</td><td>₹22,470</td></tr>
+        <tr><td>Niche Pro Pack</td><td>₹1,999</td><td>40</td><td>₹79,960</td></tr>
+        <tr><td>Premium Bundle</td><td>₹3,999</td><td>25</td><td>₹99,975</td></tr>
+        <tr><td>Full Shop (5+)</td><td>avg ₹1.6K</td><td>100</td><td>₹1,60,000</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Best Platforms to Sell</div>
+    <div class="sidebar-card-body">
+      <div class="platform-item">
+        <div><div class="platform-name">Gumroad</div><div class="platform-fee">10% fee</div></div>
+        <span class="platform-tag ptag-best">Best Start</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Instamojo</div><div class="platform-fee">UPI + Cards</div></div>
+        <span class="platform-tag ptag-india">India First</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Whop</div><div class="platform-fee">3% fee</div></div>
+        <span class="platform-tag ptag-global">Growing</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Your Website</div><div class="platform-fee">0% fee</div></div>
+        <span class="platform-tag ptag-best">Long-term</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CHAPTER 2 — eBOOKS                         -->
+<!-- ════════════════════════════════════════════ -->
+<div id="ch2">
+<div class="chapter-divider reveal locked-blur">
+  <div class="chapter-glow" style="background:var(--c2)"></div>
+  <div class="chapter-inner">
+    <div class="chapter-meta">
+      <div class="chapter-num-big" style="color:var(--c2)">02</div>
+      <div class="chapter-info">
+        <div class="badge badge-2">📚 Evergreen Income</div>
+        <h2>eBooks</h2>
+      </div>
+    </div>
+    <div class="chapter-right">
+      <div class="chapter-earning earn-2">₹66,000 – ₹6,60,000</div>
+      <div class="chapter-earning-lbl">Per Month Potential</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body locked-blur">
+<div class="article-main">
+
+  <div class="intro-block reveal">
+    eBooks are the most underrated digital product of 2026. They're dismissed as "old school," which means less competition — but the Indian creator selling a well-positioned eBook on <strong>"How to Crack Tier-1 CA Clients as a Freelancer"</strong> or <strong>"The Side Income Playbook for Indian Salaried Employees"</strong> is quietly generating ₹50,000–₹2,00,000/month with zero paid ads.
+  </div>
+
+  <div class="pull-quote reveal locked-blur">
+    <p>"The best eBook is a 10,000-word answer to the most painful question in your niche — written better than anything available free online."</p>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c2)"></div>
+    <span class="sec-label-text">Key Metrics</span>
+  </div>
+
+  <div class="metrics-row reveal">
+    <div class="metric-cell">
+      <div class="metric-val earn-2">1–3 Weeks</div>
+      <div class="metric-lbl">Time to Write</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c2);--w:40%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-2">₹500–₹3,500</div>
+      <div class="metric-lbl">Price Range</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c2);--w:45%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-2">97%+</div>
+      <div class="metric-lbl">Profit Margin</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c2);--w:97%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-2">Medium</div>
+      <div class="metric-lbl">Difficulty Level</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c2);--w:50%"></div></div>
+    </div>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c2)"></div>
+    <span class="sec-label-text">Step-by-Step Creation Guide</span>
+  </div>
+
+  <div class="steps-container reveal">
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c2)">1</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Find the Painful Question Your Audience Is Already Paying to Answer</div>
+        <div class="step-desc">Go to Amazon India and search for books in your niche. Sort by "Best Sellers." Read the 2-star and 3-star reviews — buyers will literally tell you what the book was missing. That gap is your eBook. Also check Quora for questions with 100K+ views in your niche — those are the questions people are desperate enough to pay for a complete answer to.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c2)">2</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Write a Focused 10,000–20,000 Word Manuscript with AI Assistance</div>
+        <div class="step-desc">A good eBook is 40–80 pages — comprehensive but not padded. Use ChatGPT or Claude to draft sections, then heavily edit with your own voice, expertise, and Indian-specific examples. Your personal experience and local context is what makes it worth paying for. AI can generate structure; you provide the real insight.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c2)">3</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Design a Professional PDF in Canva</div>
+        <div class="step-desc">Canva's "Ebook" templates are excellent starting points. Invest time in: a compelling cover (your product image IS your marketing), consistent chapter headers, pulled quotes in stylized boxes, and a clean table of contents. A Canva-designed eBook that looks professional will outsell better-written but poorly designed content every time.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c2)">4</div></div>
+      <div class="step-content">
+        <div class="step-title">Price Strategically for India</div>
+        <div class="step-desc">For Indian buyers: ₹299–₹499 is "impulse buy" territory. ₹999–₹1,999 is "considered purchase" — needs more convincing. ₹2,999+ requires strong social proof. Start at ₹499–₹999 to build reviews, then raise price. For international buyers via Gumroad: $9–$29 works well. Never price below ₹299 — it signals low quality.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROMPTS SECTION -->
+  <div class="prompts-section-wrap reveal">
+    <button class="get-prompts-btn" onclick="togglePrompts(this, 'prompts-ch2')">
+      <span class="btn-icon">📚</span>
+      Get AI Prompts to Write Your eBook
+      <span class="btn-arrow">▼</span>
+    </button>
+    <div class="prompts-container" id="prompts-ch2">
+      <div class="prompt-tabs">
+        <div class="prompt-tab active" onclick="switchTab(this, 'ch2-t1')">Outline & Writing</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch2-t2')">Sales Copy</div>
+      </div>
+      <div class="prompt-category active" id="ch2-t1">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 01</span>
+              <span class="prompt-name" style="color:var(--c2)">Complete eBook Outline Generator</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates a full, sellable eBook structure with chapters, key points, and Indian-specific examples built in.</div>
+          <div class="prompt-body">You are an expert eBook author and digital product strategist. Create a complete, publishable eBook outline for the Indian market.
+
+TOPIC: <span class="prompt-variable">[your eBook topic]</span>
+TARGET READER: <span class="prompt-variable">[who they are, their pain points, their aspirations]</span>
+MY EXPERTISE/ANGLE: <span class="prompt-variable">[what unique perspective or experience do I bring?]</span>
+PRICE POINT: <span class="prompt-variable">[₹ amount I plan to charge]</span>
+
+Deliver:
+1. TITLE + 3 SUBTITLE VARIATIONS: Specific, benefit-focused, positioned for Indian buyers
+2. HOOK PARAGRAPH: The opening paragraph that makes the reader feel understood
+3. CHAPTER OUTLINE (8–10 chapters):
+   — Chapter title
+   — 3–5 key points covered
+   — 1 Indian-specific example or case study to include
+   — Word count target for this chapter
+4. INTRODUCTION FRAMEWORK: How to open the book (don't start with "In this book...")
+5. CONCLUSION FRAMEWORK: How to end so readers immediately want to take action
+6. 3 BONUS IDEAS: What extra materials would make this feel like a ₹4,999 product even at ₹999?</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch2-t2">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 02</span>
+              <span class="prompt-name" style="color:var(--c2)">Indian eBook Sales Page Writer</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Writes a complete, high-converting product page designed specifically to convert Indian readers into buyers.</div>
+          <div class="prompt-body">You are a copywriter who specializes in selling digital products to Indian audiences. Write a complete, conversion-optimized product listing for my eBook.
+
+eBOOK TITLE: <span class="prompt-variable">[title]</span>
+TARGET READER: <span class="prompt-variable">[describe in detail — profession, pain points, what they've already tried]</span>
+MAIN PROMISE: <span class="prompt-variable">[what transformation does this eBook create?]</span>
+CHAPTER TITLES: <span class="prompt-variable">[list your 8–10 chapters]</span>
+PRICE: <span class="prompt-variable">[₹ amount]</span>
+MY CREDIBILITY: <span class="prompt-variable">[why should they trust you to write about this?]</span>
+
+Write:
+• HEADLINE: Result-focused, specific number if possible
+• OPENING STORY: A 3-sentence story your ideal reader will see themselves in
+• 6 BENEFIT BULLETS: "You'll discover how to..." format
+• CHAPTER PREVIEW: Short teaser for your 3 most valuable chapters
+• SOCIAL PROOF SECTION: Template for testimonials + what to ask beta readers for
+• PRICE JUSTIFICATION: Why ₹[price] is a steal (compare to alternatives)
+• FAQ: 5 questions Indian buyers ask (include digital delivery, refund policy, format)
+• URGENCY/SCARCITY ELEMENT: An honest reason to act now
+
+Avoid hype language. Indian readers are skeptical of "make money overnight" promises — position this as the serious, practical resource they've been looking for.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insider-box reveal locked-blur">
+    <div class="insider-label">India-Specific Insight</div>
+    <h4>The eBook Topics That Sell Like Crazy in India Right Now</h4>
+    <p>Career and income topics dominate eBook sales in India. The topics with <strong>proven buying intent</strong> include: how to get a remote job, how to freelance while employed, side income strategies for salaried professionals, how to pass specific exams (CA, UPSC, GATE), and how to start a business with ₹10,000 or less.</p>
+    <div class="pro-tips">
+      <div class="pro-tip"><span class="pro-tip-icon">💡</span><p><strong>Build an Email List First:</strong> Even 500 email subscribers in your niche can generate ₹50,000–₹1,00,000 in revenue from a single eBook launch. Offer a free mini-guide in exchange for emails, then pitch the full eBook 2–3 weeks later. This is how top Indian creators generate 50+ sales on launch day.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">🔥</span><p><strong>The "Insider Information" Angle Wins:</strong> The best-selling Indian eBooks position themselves as <strong>insider knowledge most people don't have access to</strong> — "What CA toppers actually study," "The exact freelance process that gets me ₹3L/month clients," "The side hustle blueprint my MBA course never taught me." Information asymmetry is the product.</p></div>
+    </div>
+  </div>
+
+</div>
+<div class="article-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Best-Selling eBook Topics (India)</div>
+    <div class="sidebar-card-body">
+      <ul class="checklist">
+        <li>Remote Work + Freelancing</li>
+        <li>Side Income for Salaried People</li>
+        <li>Personal Finance for 20s</li>
+        <li>UPSC / CA / MBA Prep</li>
+        <li>How to Start a Business</li>
+        <li>Instagram / LinkedIn Growth</li>
+        <li>Career Switch Guides</li>
+        <li>Investing for Beginners</li>
+      </ul>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Revenue Projections</div>
+    <div class="sidebar-card-body" style="padding:0">
+      <table class="income-table">
+        <tr><th>Price</th><th>Sales/Mo</th><th>Revenue</th></tr>
+        <tr><td>₹499</td><td>100</td><td>₹49,900</td></tr>
+        <tr><td>₹999</td><td>75</td><td>₹74,925</td></tr>
+        <tr><td>₹1,999</td><td>50</td><td>₹99,950</td></tr>
+        <tr><td>₹2,999</td><td>30</td><td>₹89,970</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CHAPTER 3 — ONLINE COURSES                 -->
+<!-- ════════════════════════════════════════════ -->
+<div id="ch3">
+<div class="chapter-divider reveal locked-blur">
+  <div class="chapter-glow" style="background:var(--c3)"></div>
+  <div class="chapter-inner">
+    <div class="chapter-meta">
+      <div class="chapter-num-big" style="color:var(--c3)">03</div>
+      <div class="chapter-info">
+        <div class="badge badge-3">🎓 Highest Ticket</div>
+        <h2>Online Courses</h2>
+      </div>
+    </div>
+    <div class="chapter-right">
+      <div class="chapter-earning earn-3">₹1,60,000 – ₹16,00,000</div>
+      <div class="chapter-earning-lbl">Per Month Potential</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body locked-blur">
+<div class="article-main">
+
+  <div class="intro-block reveal">
+    Online courses are the highest-earning digital product — and the most competitive. But here's what most people miss: <strong>India's education market is the fastest-growing in the world</strong>, and Indian creators have a massive advantage. You understand the local market, cultural context, and language nuances that foreign course creators simply cannot match. A ₹5,000 course with 200 students is ₹10,00,000/month — from a single course.
+  </div>
+
+  <div class="pull-quote reveal locked-blur">
+    <p>"You don't need to be the world's best expert. You need to be the best teacher for your specific Indian audience — which you already are."</p>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c3)"></div>
+    <span class="sec-label-text">Key Metrics</span>
+  </div>
+
+  <div class="metrics-row reveal">
+    <div class="metric-cell">
+      <div class="metric-val earn-3">4–12 Weeks</div>
+      <div class="metric-lbl">Time to Create</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c3);--w:75%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-3">₹1,999–₹49,999</div>
+      <div class="metric-lbl">Price Range</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c3);--w:80%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-3">85–92%</div>
+      <div class="metric-lbl">Profit Margin</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c3);--w:88%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-3">High</div>
+      <div class="metric-lbl">Difficulty Level</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c3);--w:75%"></div></div>
+    </div>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c3)"></div>
+    <span class="sec-label-text">Step-by-Step Creation Guide</span>
+  </div>
+
+  <div class="steps-container reveal">
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c3)">1</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Define the Transformation (Not Just the Content)</div>
+        <div class="step-desc">Your course doesn't sell knowledge — it sells a transformation. Before writing a single lesson, complete this sentence: "By the end of this course, my student will go from [specific current state] to [specific desired state] in [timeframe]." Example: "From having no freelance clients to landing their first ₹50,000/month client within 60 days." Everything in your course builds toward that transformation.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c3)">2</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Validate with a Live Cohort Before Recording</div>
+        <div class="step-desc">Don't record 40 videos and then try to sell them. Sell the course first, teach it live via Zoom or Google Meet to 5–20 students at a discounted "founding member" price (₹999–₹1,999). Use their questions and confusion to refine the curriculum. Then record the polished version. You get paid to create your course instead of creating it on hope.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c3)">3</div><div class="step-connector"></div></div>
+      <div class="step-content">
+        <div class="step-title">Record Professionally on a Budget</div>
+        <div class="step-desc">Indian students are extremely forgiving of production quality as long as the content is valuable. You do NOT need a studio. You need: a decent smartphone (rear camera records 4K), natural lighting from a window, a ₹800 lapel mic from Amazon, and a simple wall or bookshelf background. OBS Studio (free) for screen recordings. Edit with Capcut (free). Total investment: ₹0–₹2,000.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-left"><div class="step-circle" style="background:var(--c3)">4</div></div>
+      <div class="step-content">
+        <div class="step-title">Host and Sell on the Right Platform</div>
+        <div class="step-desc">For Indian-focused courses: <strong>Teachable</strong> and <strong>Thinkific</strong> handle payments, delivery, and certificates. For 100% India-focused courses with UPI support: <strong>Graphy (Classplus)</strong> or <strong>Learnyst</strong> are purpose-built for Indian creators with WhatsApp integration. For premium positioning: <strong>your own website</strong> with Razorpay/Stripe. Never use Udemy — their pricing destroys your brand positioning.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROMPTS SECTION -->
+  <div class="prompts-section-wrap reveal">
+    <button class="get-prompts-btn" onclick="togglePrompts(this, 'prompts-ch3')">
+      <span class="btn-icon">🎓</span>
+      Get AI Prompts to Build Your Online Course
+      <span class="btn-arrow">▼</span>
+    </button>
+    <div class="prompts-container" id="prompts-ch3">
+      <div class="prompt-tabs">
+        <div class="prompt-tab active" onclick="switchTab(this, 'ch3-t1')">Curriculum Design</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch3-t2')">Sales & Launch</div>
+      </div>
+      <div class="prompt-category active" id="ch3-t1">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 01</span>
+              <span class="prompt-name" style="color:var(--c3)">Full Course Curriculum Designer</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates a complete, professionally structured course curriculum with module titles, lesson plans, and assignments.</div>
+          <div class="prompt-body">You are an instructional design expert and online course strategist. Create a complete curriculum for an online course targeted at Indian learners.
+
+COURSE TOPIC: <span class="prompt-variable">[what skill or transformation does this course deliver?]</span>
+TARGET STUDENT: <span class="prompt-variable">[who they are, their current skill level, their goals]</span>
+COURSE FORMAT: <span class="prompt-variable">[self-paced video course / live cohort / hybrid]</span>
+PRICE POINT: <span class="prompt-variable">[₹ amount]</span>
+COURSE LENGTH: <span class="prompt-variable">[how many weeks / hours of content?]</span>
+
+Design the complete curriculum:
+
+1. TRANSFORMATION STATEMENT: "After completing this course, students will go from __ to __ in __ weeks"
+2. MODULE STRUCTURE (6–8 modules):
+   — Module title
+   — Module goal (what does the student achieve by end of module?)
+   — 4–6 lesson titles with 2-sentence description each
+   — One hands-on assignment or project
+   — Estimated time to complete
+3. WEEK-BY-WEEK LEARNING PATH: How students progress through the content
+4. QUICK WINS: 3 early lessons that give students an immediate, tangible result (critical for retention and reviews)
+5. COMMUNITY ELEMENTS: What live sessions, Q&As, or community touchpoints to include
+6. FINAL PROJECT: A capstone project students complete to prove their transformation</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch3-t2">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 02</span>
+              <span class="prompt-name" style="color:var(--c3)">Course Launch Campaign Generator</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates a complete 7-day launch campaign plan with daily content and sales emails for Indian audiences.</div>
+          <div class="prompt-body">You are a launch strategist specializing in online course launches for Indian creators. Create a complete 7-day launch campaign for my course.
+
+COURSE NAME: <span class="prompt-variable">[name]</span>
+TARGET AUDIENCE: <span class="prompt-variable">[describe your ideal Indian student]</span>
+COURSE PRICE: <span class="prompt-variable">[₹ amount]</span>
+EARLY BIRD / LAUNCH PRICE: <span class="prompt-variable">[₹ amount, available for X days]</span>
+MY AUDIENCE SIZE: <span class="prompt-variable">[Instagram: _K, Email list: _, WhatsApp: _]</span>
+LAUNCH START DATE: <span class="prompt-variable">[date]</span>
+
+Create:
+DAY-BY-DAY LAUNCH PLAN (7 days):
+For each day, provide:
+• Instagram post idea (caption + hook)
+• WhatsApp broadcast message (if applicable)
+• Email subject line (if you have a list)
+• The specific goal for today in the launch
+
+SALES OBJECTION SCRIPTS: How to handle these common Indian buyer objections:
+— "Is this worth the money?"
+— "I'll buy later when I have time"
+— "I can find this on YouTube for free"
+— "I don't have UPI / international card"
+
+CLOSING SEQUENCE: Last 24-hour urgency messages that feel authentic, not pushy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insider-box reveal locked-blur">
+    <div class="insider-label">India-Specific Insight</div>
+    <h4>Why Indian Course Creators Have an Unfair Advantage in 2026</h4>
+    <p>Foreign course creators can't compete with you on cultural relevance. When an Indian student is choosing between a $197 course by an American business coach and a ₹4,999 course by an Indian creator who has navigated the exact same market, tax system, payment infrastructure, and social pressures — they choose the Indian creator <strong>every single time</strong>. Your local context is your moat.</p>
+    <div class="pro-tips">
+      <div class="pro-tip"><span class="pro-tip-icon">🇮🇳</span><p><strong>Use Indian Case Studies Obsessively:</strong> Every time you'd use a foreign example, replace it with an Indian one. "Like Zerodha did..." instead of "Like Amazon did..." Students see themselves in Indian examples — it makes the lesson feel immediately applicable to their reality.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">💬</span><p><strong>WhatsApp Groups Are Your Biggest Retention Tool:</strong> Indian students stay in and complete courses at significantly higher rates when there's a WhatsApp group. It creates community, enables peer accountability, and gives you direct student feedback. Build this from day one — it's free and wildly effective.</p></div>
+    </div>
+  </div>
+
+</div>
+<div class="article-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Best Platforms for India</div>
+    <div class="sidebar-card-body">
+      <div class="platform-item">
+        <div><div class="platform-name">Graphy / Classplus</div><div class="platform-fee">UPI + WhatsApp</div></div>
+        <span class="platform-tag ptag-india">India First</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Teachable</div><div class="platform-fee">Int'l payments</div></div>
+        <span class="platform-tag ptag-best">Best UX</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Learnyst</div><div class="platform-fee">Razorpay</div></div>
+        <span class="platform-tag ptag-india">Made in India</span>
+      </div>
+      <div class="platform-item">
+        <div><div class="platform-name">Your Website</div><div class="platform-fee">0% fee</div></div>
+        <span class="platform-tag ptag-best">Long-term</span>
+      </div>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Revenue Projections</div>
+    <div class="sidebar-card-body" style="padding:0">
+      <table class="income-table">
+        <tr><th>Course Price</th><th>Students</th><th>Revenue</th></tr>
+        <tr><td>₹1,999</td><td>100</td><td>₹1,99,900</td></tr>
+        <tr><td>₹4,999</td><td>80</td><td>₹3,99,920</td></tr>
+        <tr><td>₹9,999</td><td>50</td><td>₹4,99,950</td></tr>
+        <tr><td>₹24,999</td><td>20</td><td>₹4,99,980</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CHAPTER 4 — TEMPLATES & PRINTABLES         -->
+<!-- ════════════════════════════════════════════ -->
+<div id="ch4">
+<div class="chapter-divider reveal locked-blur">
+  <div class="chapter-glow" style="background:var(--c4)"></div>
+  <div class="chapter-inner">
+    <div class="chapter-meta">
+      <div class="chapter-num-big" style="color:var(--c4)">04</div>
+      <div class="chapter-info">
+        <div class="badge badge-4">📋 True Passive Income</div>
+        <h2>Templates &amp; Printables</h2>
+      </div>
+    </div>
+    <div class="chapter-right">
+      <div class="chapter-earning earn-4">₹25,000 – ₹3,30,000</div>
+      <div class="chapter-earning-lbl">Per Month Potential</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body locked-blur">
+<div class="article-main">
+
+  <div class="intro-block reveal">
+    Templates and printables are the ultimate "set it and forget it" digital product. You design something once in Canva and it sells for years with zero extra work. The secret that most Indian creators miss: <strong>design for Indian use cases</strong>. A "Wedding Budget Tracker (Indian Wedding Edition)" will outsell any generic American wedding planner template by 10x on Etsy, where Indian weddings are massively under-served.
+  </div>
+
+  <div class="pull-quote reveal locked-blur">
+    <p>"The most profitable templates solve a problem that happens repeatedly — budgets, social media calendars, invoices, planners. Recurring pain means recurring sales."</p>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c4)"></div>
+    <span class="sec-label-text">Key Metrics</span>
+  </div>
+
+  <div class="metrics-row reveal">
+    <div class="metric-cell">
+      <div class="metric-val earn-4">1–3 Days</div>
+      <div class="metric-lbl">Time to Create</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c4);--w:20%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-4">₹250–₹2,500</div>
+      <div class="metric-lbl">Price Per Template</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c4);--w:30%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-4">98%+</div>
+      <div class="metric-lbl">Profit Margin</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c4);--w:98%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-4">Very Low</div>
+      <div class="metric-lbl">Difficulty Level</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c4);--w:15%"></div></div>
+    </div>
+  </div>
+
+  <div class="prompts-section-wrap reveal" style="margin-top:28px">
+    <button class="get-prompts-btn" onclick="togglePrompts(this, 'prompts-ch4')">
+      <span class="btn-icon">📋</span>
+      Get AI Prompts for Your Templates Business
+      <span class="btn-arrow">▼</span>
+    </button>
+    <div class="prompts-container" id="prompts-ch4">
+      <div class="prompt-category active" id="ch4-t1">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 01</span>
+              <span class="prompt-name" style="color:var(--c4)">Etsy Template Shop Strategist</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates a complete Etsy shop strategy for selling templates, including niche validation and listing optimization.</div>
+          <div class="prompt-body">You are an Etsy SEO expert and digital product strategist. Help me build a profitable Etsy shop selling Canva templates with Indian-specific designs.
+
+MY DESIGN SKILLS: <span class="prompt-variable">[beginner / intermediate / advanced in Canva]</span>
+NICHE I'M CONSIDERING: <span class="prompt-variable">[e.g., Indian wedding stationery, business templates for Indian SMEs, academic planners]</span>
+MY TIME INVESTMENT: <span class="prompt-variable">[hours per week I can dedicate]</span>
+
+Provide:
+1. NICHE VALIDATION: Is this niche viable on Etsy? What's the competition like? Estimated monthly searches?
+2. FIRST 10 PRODUCTS TO CREATE: Specific template ideas with exact Etsy-optimized titles
+3. PRICING STRATEGY: Individual prices vs. bundle prices vs. subscriptions
+4. ETSY LISTING FORMULA: Title structure, key tags to include, description framework
+5. CANVA TEMPLATE STRUCTURE: How to set up the template so buyers can easily edit it
+6. INDIA-SPECIFIC OPPORTUNITY: Which Indian templates are MASSIVELY underserved on Etsy right now?
+7. MONTH 1 PLAN: Exactly what to do in the first 30 days to get your first 10 sales</div>
+        </div>
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 02</span>
+              <span class="prompt-name" style="color:var(--c4)">Indian Wedding Template Pack Designer</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Designs a complete Indian wedding template pack that's massively underserved on global marketplaces.</div>
+          <div class="prompt-body">You are a professional graphic designer and Canva expert. Help me design and position a premium Indian Wedding Stationery & Planning Template Pack for sale on Etsy and Gumroad.
+
+WEDDING TYPE FOCUS: <span class="prompt-variable">[North Indian / South Indian / Pan-India / Specific community]</span>
+PRICE POINT: <span class="prompt-variable">[individual templates at ₹__ or bundle at ₹__]</span>
+MY DESIGN LEVEL: <span class="prompt-variable">[beginner / intermediate / advanced]</span>
+
+Provide:
+1. COMPLETE PACK CONTENTS: List all 15–20 templates to include (invitations, RSVP, menus, programs, thank you cards, save the dates, social media posts, etc.)
+2. DESIGN BRIEF: For each template category:
+   — Size/dimensions
+   — Color palette suggestions (traditional + modern fusion)
+   — Key design elements specific to Indian weddings
+   — Fonts to use (available free in Canva)
+3. DIFFERENTIATION STRATEGY: How to make these templates stand out from generic "Indian-inspired" templates made by non-Indians
+4. ETSY LISTING COPY: Title, description, and tags for the main bundle listing
+5. UPSELL STRATEGY: What higher-priced customization service can I offer alongside the templates?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insider-box reveal locked-blur">
+    <div class="insider-label">India-Specific Insight</div>
+    <h4>The Massively Underserved Indian Template Niches on Global Marketplaces</h4>
+    <p>International buyers on Etsy actively search for Indian-themed templates — and there's almost nothing good available. This is your opportunity. <strong>Indian wedding stationery, Diwali business card templates, Holi social media posts, Indian festival calendar templates, GST invoice templates, Indian New Year planners</strong> — these searches happen every day with barely any quality products available.</p>
+    <div class="pro-tips">
+      <div class="pro-tip"><span class="pro-tip-icon">🌍</span><p><strong>Sell to NRIs and the Indian Diaspora:</strong> Non-resident Indians across USA, UK, Canada, and Australia are actively looking for authentic Indian design templates for their businesses, events, and celebrations. They pay in USD, and they trust Indian creators to get the aesthetic right. This is your most valuable customer segment.</p></div>
+    </div>
+  </div>
+
+</div>
+<div class="article-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Top Template Categories</div>
+    <div class="sidebar-card-body">
+      <ul class="checklist">
+        <li>Indian Wedding Stationery</li>
+        <li>Social Media Content Packs</li>
+        <li>Business Invoice Templates</li>
+        <li>Academic Planner / Study</li>
+        <li>GST / Finance Trackers</li>
+        <li>Festival Greeting Posts</li>
+        <li>Resume / CV Templates</li>
+        <li>Startup Pitch Decks</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CHAPTER 5 — NOTION + AI SYSTEMS            -->
+<!-- ════════════════════════════════════════════ -->
+<div id="ch5">
+<div class="chapter-divider reveal locked-blur">
+  <div class="chapter-glow" style="background:var(--c5)"></div>
+  <div class="chapter-inner">
+    <div class="chapter-meta">
+      <div class="chapter-num-big" style="color:var(--c5)">05</div>
+      <div class="chapter-info">
+        <div class="badge badge-5">⚡ 2026's Hot Category</div>
+        <h2>Notion + AI Systems</h2>
+      </div>
+    </div>
+    <div class="chapter-right">
+      <div class="chapter-earning earn-5">₹50,000 – ₹5,80,000</div>
+      <div class="chapter-earning-lbl">Per Month Potential</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body locked-blur">
+<div class="article-main">
+
+  <div class="intro-block reveal">
+    Notion templates with embedded AI prompt banks are the <strong>fastest-growing digital product category in 2026</strong>. Notion's user base in India has tripled in the last 2 years, driven by students, creators, and startup founders. The opportunity: most Notion templates available are designed for Western workflows. Indian-context Notion systems — for Indian freelancers, CA firms, D2C brands, and startup founders — are almost entirely missing from the market.
+  </div>
+
+  <div class="pull-quote reveal locked-blur">
+    <p>"Don't sell a 'Notion template.' Sell a 'Freelancer Business OS,' a 'Content Creator Dashboard,' or a 'Startup Operations System.' The word 'template' kills perceived value."</p>
+  </div>
+
+  <div class="sec-label reveal">
+    <div class="sec-label-line" style="background:var(--c5)"></div>
+    <span class="sec-label-text">Key Metrics</span>
+  </div>
+
+  <div class="metrics-row reveal">
+    <div class="metric-cell">
+      <div class="metric-val earn-5">1–2 Weeks</div>
+      <div class="metric-lbl">Time to Create</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c5);--w:35%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-5">₹1,600–₹8,000</div>
+      <div class="metric-lbl">Price Range</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c5);--w:55%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-5">95%+</div>
+      <div class="metric-lbl">Profit Margin</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c5);--w:95%"></div></div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-val earn-5">Medium</div>
+      <div class="metric-lbl">Difficulty Level</div>
+      <div class="metric-bar"><div class="metric-fill" style="background:var(--c5);--w:55%"></div></div>
+    </div>
+  </div>
+
+  <div class="prompts-section-wrap reveal" style="margin-top:28px">
+    <button class="get-prompts-btn" onclick="togglePrompts(this, 'prompts-ch5')">
+      <span class="btn-icon">⚡</span>
+      Get AI Prompts for Your Notion Systems Business
+      <span class="btn-arrow">▼</span>
+    </button>
+    <div class="prompts-container" id="prompts-ch5">
+      <div class="prompt-tabs">
+        <div class="prompt-tab active" onclick="switchTab(this, 'ch5-t1')">Build Your System</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch5-t2')">AI Prompt Bank</div>
+        <div class="prompt-tab" onclick="switchTab(this, 'ch5-t3')">Launch Content</div>
+      </div>
+      <div class="prompt-category active" id="ch5-t1">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 01</span>
+              <span class="prompt-name" style="color:var(--c5)">Notion System Architecture Generator</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Creates a complete, professional Notion template system blueprint designed to sell at premium prices.</div>
+          <div class="prompt-body">You are a Notion expert and digital product strategist. Design a complete, premium Notion template system for the following niche.
+
+SYSTEM NAME: <span class="prompt-variable">[what do you want to call this system? e.g., "Indian Freelancer Business OS"]</span>
+TARGET USER: <span class="prompt-variable">[who is this for, what do they do, what problems do they face?]</span>
+PRICE POINT: <span class="prompt-variable">[₹ amount]</span>
+INDIA-SPECIFIC CONTEXT: <span class="prompt-variable">[any India-specific workflows, platforms, or tax/compliance needs to include?]</span>
+
+Design the complete system:
+1. SYSTEM OVERVIEW: What this OS helps users manage (3-4 sentences positioning statement)
+2. PAGES & SECTIONS:
+   — All properties/columns to include
+   — 3 most useful views (table, kanban, calendar, gallery)
+   — How it connects to other databases
+   — Sample entries to pre-populate for demonstration
+3. INDIA-SPECIFIC ADDITIONS:
+   — GST tracking fields (if applicable)
+   — Indian payment methods integration notes (Razorpay, UPI)
+   — Indian holiday calendar integration
+4. AI COMMAND CENTER: Structure for 40 embedded AI prompts organized into 5 categories
+5. QUICK START GUIDE: Onboarding steps for a new Indian user
+6. PRODUCT POSITIONING: Gumroad listing title, 5 benefit bullets, what screenshots show the best value</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch5-t2">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 02</span>
+              <span class="prompt-name" style="color:var(--c5)">AI Prompt Bank Builder for Notion Templates</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Generates the complete AI Prompt Hub section you embed inside your Notion template — the feature that sets your product apart from competitors.</div>
+          <div class="prompt-body">You are an AI workflow expert creating an embedded prompt bank for a Notion template product. I need a comprehensive AI Command Center for the following template.
+
+TEMPLATE NAME: <span class="prompt-variable">[name]</span>
+TARGET USER: <span class="prompt-variable">[who they are and what they do]</span>
+TEMPLATE'S CORE WORKFLOW: <span class="prompt-variable">[describe the main tasks this system helps with]</span>
+INDIA CONTEXT: <span class="prompt-variable">[any India-specific workflows to address?]</span>
+
+Build a complete AI Prompt Hub with 50 prompts organized into 5 categories (10 prompts each):
+
+For EVERY prompt, provide:
+• Prompt Title (what it does — 4–6 words)
+• Best AI Tool (ChatGPT / Claude / Both)
+• Difficulty (Beginner / Intermediate)
+• The Complete Prompt (full text, [VARIABLE] placeholders in brackets, ready to copy-paste)
+• Expected Output (1 sentence describing what they'll get back)
+• Pro Tip (1 sentence on how to customize for best results)
+
+Quality bar: Every prompt must work reliably and produce genuinely useful output. No generic prompts. All should be specifically tailored to the Indian professional's workflow.</div>
+        </div>
+      </div>
+      <div class="prompt-category" id="ch5-t3">
+        <div class="prompt-block">
+          <div class="prompt-header">
+            <div class="prompt-title-area">
+              <span class="prompt-num">PROMPT 03</span>
+              <span class="prompt-name" style="color:var(--c5)">Full India Launch Content Package</span>
+            </div>
+            <button class="copy-btn" onclick="copyPrompt(this)">⊕ Copy</button>
+          </div>
+          <div class="prompt-purpose">Writes everything you need to launch — Gumroad description, Instagram content, LinkedIn post, and WhatsApp broadcast messages.</div>
+          <div class="prompt-body">You are a launch copywriter and social media strategist specializing in Indian digital product launches. Write a complete launch content package for my Notion template product.
+
+PRODUCT DETAILS:
+Template Name: <span class="prompt-variable">[name]</span>
+Target Buyer: <span class="prompt-variable">[describe them precisely — profession, pain points]</span>
+Core Transformation: <span class="prompt-variable">[what their work looks like after using this system]</span>
+Key Features: <span class="prompt-variable">[list 5–7 main things included]</span>
+Price: <span class="prompt-variable">[₹ amount]</span>
+Platform: <span class="prompt-variable">[Gumroad / Instamojo / Own website]</span>
+
+DELIVERABLE 1 — GUMROAD PRODUCT PAGE: Complete description with headline, hook, benefit bullets, full "what's included" breakdown, who it's for, FAQ (4 questions), and CTA.
+
+DELIVERABLE 2 — INSTAGRAM REELS HOOK LIST: 10 scroll-stopping first lines for Reels about this product (Indian-context specific)
+
+DELIVERABLE 3 — LINKEDIN POST: 400-word post framing this as a productivity solution for Indian professionals
+
+DELIVERABLE 4 — WHATSAPP BROADCAST: 3-message sequence for announcing to a warm WhatsApp audience:
+Message 1: Build curiosity (no pitch yet)
+Message 2: Soft reveal with one key feature
+Message 3: Launch announcement with link and price
+
+Write all copy in clear, honest English. Indian buyers are smart — avoid hype, focus on specific tangible value.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insider-box reveal locked-blur">
+    <div class="insider-label">Advanced Positioning</div>
+    <h4>Why "Notion Templates" Is the Wrong Positioning — Even in India</h4>
+    <p>Don't sell a "Notion template." Sell a <strong>"system," a "dashboard," or an "OS."</strong> The word "template" implies something simple and cheap. "Indian Freelancer Business Dashboard" implies a premium, comprehensive solution. Same product, different positioning, dramatically different pricing power. A "Notion template" sells for ₹299–₹799. A <strong>"Freelancer Business OS with AI Prompt Bank + Lifetime Updates"</strong> sells for ₹3,999–₹6,499. The only difference is how you describe what it is.</p>
+    <div class="pro-tips">
+      <div class="pro-tip"><span class="pro-tip-icon">🎯</span><p><strong>LinkedIn for B2B Notion Templates:</strong> Notion templates that target Indian professionals (consultants, startup founders, marketers) perform exceptionally well on LinkedIn. Post a "Here's my exact client management system in Notion" breakdown with screenshots. These posts regularly get 10,000–50,000 impressions and convert well to product sales.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">🔄</span><p><strong>The "Setup Service" Upsell:</strong> Offer a paid ₹3,999 "setup service" where you duplicate and customize the Notion template for the buyer's specific situation via a Loom video. This takes you 20 minutes but transforms a ₹1,999 product sale into a ₹5,998 total transaction.</p></div>
+      <div class="pro-tip"><span class="pro-tip-icon">📦</span><p><strong>The India Bundle Strategy:</strong> Once you have 3 related templates, bundle them. "Indian Freelancer Complete Toolkit — Client OS + Project Tracker + Invoice System" at ₹7,999. This bundle approach often outperforms selling individual templates and creates a perception of extreme value.</p></div>
+    </div>
+  </div>
+
+</div>
+<div class="article-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Top Notion Template Niches (India)</div>
+    <div class="sidebar-card-body">
+      <ul class="checklist">
+        <li>Indian Freelancer CRM</li>
+        <li>Content Creator + Reels OS</li>
+        <li>Startup Operations Dashboard</li>
+        <li>CA Firm Management System</li>
+        <li>Job Search + Placement Tracker</li>
+        <li>Student Academic Planner</li>
+        <li>D2C Brand Marketing OS</li>
+        <li>Newsletter + Community System</li>
+      </ul>
+    </div>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-header">Revenue Projections</div>
+    <div class="sidebar-card-body" style="padding:0">
+      <table class="income-table">
+        <tr><th>Product</th><th>Price</th><th>Sales</th><th>Revenue</th></tr>
+        <tr><td>Basic template</td><td>₹1,599</td><td>30</td><td>₹47,970</td></tr>
+        <tr><td>Premium OS</td><td>₹3,999</td><td>40</td><td>₹1,59,960</td></tr>
+        <tr><td>3-template bundle</td><td>₹7,999</td><td>25</td><td>₹1,99,975</td></tr>
+        <tr><td>Full shop (5+)</td><td>avg ₹4K</td><td>100</td><td>₹4,00,000</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+</div><!-- /locked-content -->
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer">
+  <div class="footer-glow"></div>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">Digital Money Blueprint</div>
+      <p class="footer-desc">India's most comprehensive guide to building profitable digital product businesses in 2026. All strategies are India-focused, with real pricing, real platforms, and actionable steps built for Indian creators.</p>
+      <p class="footer-desc" style="margin-bottom:18px;margin-top:14px;font-size:12px;color:var(--muted)">Created by <strong style="color:var(--gold)">Ecom Adii</strong> — Follow for daily digital business tips:</p>
+
+      <a href="https://www.instagram.com/ecomadii" target="_blank" class="footer-ig">
+        <span class="ig-icon">📸</span>
+        <span class="ig-text">
+          <span class="ig-handle">@ecomadii</span>
+          <span class="ig-follow">Follow on Instagram →</span>
+        </span>
+      </a>
+
+      <div class="ig-floating-container" style="margin-top:12px">
+        <span class="ig-follower-count">Daily tips on <span>Digital Products</span>, <span>Ecom</span> & <span>AI</span></span>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Products Covered</div>
+      <ul class="footer-links">
+        <li><a href="#ch1">01 — AI Prompt Packs</a></li>
+        <li><a href="#ch2">02 — eBooks</a></li>
+        <li><a href="#ch3">03 — Online Courses</a></li>
+        <li><a href="#ch4">04 — Templates & Printables</a></li>
+        <li><a href="#ch5">05 — Notion + AI Systems</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Key Resources</div>
+      <ul class="footer-links">
+        <li><a href="https://gumroad.com" target="_blank">Gumroad — Digital Storefront</a></li>
+        <li><a href="https://instamojo.com" target="_blank">Instamojo — India Payments</a></li>
+        <li><a href="https://teachable.com" target="_blank">Teachable — Course Platform</a></li>
+        <li><a href="https://canva.com" target="_blank">Canva — Design Tool</a></li>
+        <li><a href="https://notion.so" target="_blank">Notion — Workspace Builder</a></li>
+        <li><a href="https://promptbase.com" target="_blank">PromptBase — Prompt Marketplace</a></li>
+      </ul>
+      <div style="margin-top:24px">
+        <div class="footer-col-title">Connect with Ecom Adii</div>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/ecomadii" target="_blank">📸 Instagram — @ecomadii</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Digital Money Blueprint © 2026 · Created by Ecom Adii</span>
+    <span>Income figures are projections based on market research. Individual results will vary.</span>
+  </div>
+</footer>
+
+<script>
+/* ── PARTICLES ── */
+(function() {
+  const container = document.getElementById('particles');
+  const count = 25;
+  for (let i = 0; i < count; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.left = Math.random() * 100 + 'vw';
+    p.style.animationDuration = (8 + Math.random() * 12) + 's';
+    p.style.animationDelay = (Math.random() * 15) + 's';
+    p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
+    p.style.opacity = (0.2 + Math.random() * 0.4);
+    container.appendChild(p);
+  }
+})();
+
+/* ── SCROLL REVEAL ── */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* ── BAR FILL ── */
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.animationPlayState = 'running';
+    }
+  });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.metric-fill, .income-fill').forEach(el => {
+  el.style.animationPlayState = 'paused';
+  barObserver.observe(el);
+});
+
+/* ── SCROLL TO TOP ── */
+const scrollBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  scrollBtn.classList.toggle('visible', window.scrollY > 400);
+});
+
+/* ── TOGGLE PROMPTS ── */
+function togglePrompts(btn, containerId) {
+  const container = document.getElementById(containerId);
+  const isOpen = container.classList.contains('open');
+
+  if (isOpen) {
+    container.classList.remove('open');
+    btn.classList.remove('open');
+  } else {
+    container.classList.add('open');
+    btn.classList.add('open');
+    setTimeout(() => {
+      btn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 50);
+  }
+}
+
+/* ── SWITCH TABS ── */
+function switchTab(tab, categoryId) {
+  const container = tab.closest('.prompts-container');
+  container.querySelectorAll('.prompt-tab').forEach(t => t.classList.remove('active'));
+  container.querySelectorAll('.prompt-category').forEach(c => c.classList.remove('active'));
+  tab.classList.add('active');
+  const cat = document.getElementById(categoryId);
+  if (cat) {
+    cat.classList.add('active');
+  }
+}
+
+/* ── COPY PROMPT ── */
+function copyPrompt(btn) {
+  const body = btn.closest('.prompt-block').querySelector('.prompt-body');
+  const text = body.innerText;
+
+  const doCopy = (txt) => {
+    btn.textContent = '✓ Copied!';
+    btn.classList.add('done');
+    setTimeout(() => {
+      btn.innerHTML = '⊕ Copy';
+      btn.classList.remove('done');
+    }, 2500);
+  };
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(() => doCopy(text)).catch(() => fallbackCopy(text, doCopy));
+  } else {
+    fallbackCopy(text, doCopy);
+  }
+}
+
+function fallbackCopy(text, callback) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  try {
+    document.execCommand('copy');
+    callback(text);
+  } catch (e) {
+    console.warn('Copy failed:', e);
+  }
+  document.body.removeChild(ta);
+}
+</script>
+
+<!-- PAYWALL BAR -->
+<div id="paywall-bar">
+  <div class="paywall-label">🔒 Free Preview</div>
+  <div class="paywall-text">Only Chapter 1 intro is free — <span>Unlock the Full Guide for just ₹19</span></div>
+  <button class="paywall-btn" onclick="openAuthModal()">
+    🔓 Unlock Full Guide
+    <span class="paywall-price">₹19</span>
+  </button>
+  <div class="paywall-trust">
+    <span>🔐 100% Secure</span>
+    <span>⚡ Instant Access</span>
+    <span>📱 Razorpay</span>
+  </div>
+</div>
+
+<!-- AUTH MODAL (Login / Signup) -->
+<div id="auth-modal">
+  <div class="modal-bg" onclick="closeAuthModal()"></div>
+  <div class="modal-box">
+    <button class="modal-x" onclick="closeAuthModal()">✕</button>
+    <div class="modal-ico">🔐</div>
+
+    <!-- Tabs -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" onclick="switchAuthTab('login')">Login</button>
+      <button class="auth-tab" onclick="switchAuthTab('signup')">Signup</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div id="auth-login">
+      <div class="modal-ttl">Welcome Back! 👋</div>
+      <div class="modal-sub">Log in to your account and continue reading the full guide.</div>
+      <div class="auth-field">
+        <label>Email</label>
+        <input type="email" id="login-email" placeholder="Enter your e-mail" autocomplete="email">
+        <div class="auth-important-note">⚠️ <strong>Important:</strong> Make sure you are entering your correct E-mail</div>
+      </div>
+      <div class="auth-field">
+        <label>Password</label>
+        <input type="password" id="login-pass" placeholder="••••••••" autocomplete="current-password">
+        <div class="auth-remember-note">🔑 You must remember your password — it cannot be recovered later.</div>
+      </div>
+      <div id="login-err" class="auth-err"></div>
+      <button class="modal-pay-btn" onclick="doLogin()">Log In →</button>
+      <div class="auth-switch">Don't have an account? <span onclick="switchAuthTab('signup')">Sign Up</span></div>
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div id="auth-signup" style="display:none">
+      <div class="modal-ttl">Create Your Account 🚀</div>
+      <div class="modal-sub">Create your account first, then pay ₹19 — get lifetime access instantly.</div>
+      <div class="auth-field">
+        <label>Name</label>
+        <input type="text" id="signup-name" placeholder="Your Name" autocomplete="name">
+      </div>
+      <div class="auth-field">
+        <label>Email</label>
+        <input type="email" id="signup-email" placeholder="Enter your e-mail" autocomplete="email">
+        <div class="auth-important-note">⚠️ <strong>Important:</strong> Make sure you are entering your correct E-mail</div>
+      </div>
+      <div class="auth-field">
+        <label>Password (min 6 characters)</label>
+        <input type="password" id="signup-pass" placeholder="••••••••" autocomplete="new-password">
+        <div class="auth-remember-note">🔑 You must remember your password — it cannot be recovered later.</div>
+      </div>
+      <div id="signup-err" class="auth-err"></div>
+      <button class="modal-pay-btn" onclick="doSignup()">Create Account →</button>
+      <div class="auth-switch">Already have an account? <span onclick="switchAuthTab('login')">Log In</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div id="pay-modal">
+  <div class="modal-bg"></div>
+  <div class="modal-box">
+    <div class="modal-ico">📘</div>
+    <div class="modal-ttl">One Last Step! 🎯</div>
+    <div class="modal-sub">Account created! Now pay just ₹19 and get lifetime access to the full guide.</div>
+    <div class="modal-list">
+      <div class="modal-list-ttl">What You'll Get</div>
+      <ul>
+        <li>Chapter 1 — AI Prompt Packs (Full + Prompts)</li>
+        <li>Chapter 2 — eBooks (Full + Prompts)</li>
+        <li>Chapter 3 — Online Courses (₹1.6L–16L/mo)</li>
+        <li>Chapter 4 — Templates &amp; Printables</li>
+        <li>Chapter 5 — Notion + AI Systems</li>
+        <li>15+ Ready-to-use AI Prompts</li>
+      </ul>
+    </div>
+    <div class="modal-price-row">
+      <div class="modal-price">₹19</div>
+      <div class="modal-strike">₹499</div>
+      <div class="modal-off">96% OFF</div>
+    </div>
+    <button class="modal-pay-btn" onclick="startPayment()">Pay ₹19 &amp; Unlock Now →</button>
+    <div class="modal-secure">🔐 Secured by Razorpay · UPI · Cards · NetBanking</div>
+  </div>
+</div>
+
+<!-- SUCCESS SCREEN -->
+<div id="success-screen">
+  <div class="success-ico">✓</div>
+  <div class="success-ttl">Payment Successful! 🎉</div>
+  <div class="success-sub" id="success-msg">Your full guide is now unlocked! All 5 chapters and AI prompts are ready to read.</div>
+  <button class="success-btn" onclick="unlockAll()">Read Full Guide →</button>
+</div>
+
+<!-- LOGGED IN TOPBAR -->
+<div id="user-topbar">
+  <span id="user-topbar-name">👤</span>
+  <button onclick="doLogout()">Logout</button>
+</div>
+
+<!-- RAZORPAY SDK -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+var RZP_KEY = 'rzp_live_SNE3s8hvdZcgwG';
+var PRICE   = 1900;
+var DB_KEY  = 'bp_users_db';
+var SES_KEY = 'bp_current_user';
+
+var bar    = document.getElementById('paywall-bar');
+var locked = document.getElementById('locked-content');
+
+/* ══ HELPERS: localStorage user DB ══ */
+function getDB() {
+  try { return JSON.parse(localStorage.getItem(DB_KEY)) || {}; } catch(e) { return {}; }
+}
+function saveDB(db) {
+  localStorage.setItem(DB_KEY, JSON.stringify(db));
+}
+function getCurrentUser() {
+  try { return JSON.parse(localStorage.getItem(SES_KEY)) || null; } catch(e) { return null; }
+}
+function setCurrentUser(user) {
+  localStorage.setItem(SES_KEY, JSON.stringify(user));
+}
+function clearCurrentUser() {
+  localStorage.removeItem(SES_KEY);
+}
+function hashPass(str) {
+  /* Simple hash — not cryptographic but good enough for localStorage */
+  var h = 0;
+  for (var i = 0; i < str.length; i++) {
+    h = Math.imul(31, h) + str.charCodeAt(i) | 0;
+  }
+  return h.toString(16);
+}
+
+/* ══ INIT: check if logged in ══ */
+(function init() {
+  var user = getCurrentUser();
+  if (user && user.paid) {
+    showUserBar(user);
+    doUnlock(false);
+  } else if (user && !user.paid) {
+    /* Logged in but not paid — show payment modal */
+    showUserBar(user);
+    showPayModal();
+    setupPaywallBar();
+  } else {
+    setupPaywallBar();
+  }
+})();
+
+function setupPaywallBar() {
+  if (locked && bar) {
+    var io = new IntersectionObserver(function(entries) {
+      bar.classList.toggle('visible', entries[0].isIntersecting);
+    }, { threshold: 0.01 });
+    io.observe(locked);
+  }
+}
+
+/* ══ AUTH MODAL ══ */
+function openAuthModal() {
+  var user = getCurrentUser();
+  if (user && !user.paid) { showPayModal(); return; }
+  if (user && user.paid)  { doUnlock(false); return; }
+  document.getElementById('auth-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeAuthModal() {
+  document.getElementById('auth-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function switchAuthTab(tab) {
+  document.querySelectorAll('.auth-tab').forEach(function(t,i){
+    t.classList.toggle('active', (tab==='login' && i===0)||(tab==='signup' && i===1));
+  });
+  document.getElementById('auth-login').style.display  = tab==='login'  ? 'block' : 'none';
+  document.getElementById('auth-signup').style.display = tab==='signup' ? 'block' : 'none';
+  document.getElementById('login-err').textContent  = '';
+  document.getElementById('signup-err').textContent = '';
+}
+
+/* ══ SIGNUP ══ */
+function doSignup() {
+  var name  = document.getElementById('signup-name').value.trim();
+  var email = document.getElementById('signup-email').value.trim().toLowerCase();
+  var pass  = document.getElementById('signup-pass').value;
+  var err   = document.getElementById('signup-err');
+
+  if (!name)              { err.textContent = '❌ Please enter your name'; return; }
+  if (!email || !email.includes('@')) { err.textContent = '❌ Please enter a valid email address'; return; }
+  if (pass.length < 6)    { err.textContent = '❌ Password must be at least 6 characters'; return; }
+
+  var db = getDB();
+  if (db[email])          { err.textContent = '❌ This email is already registered. Please log in!'; return; }
+
+  var user = { name: name, email: email, pass: hashPass(pass), paid: false, createdAt: Date.now() };
+  db[email] = user;
+  saveDB(db);
+  setCurrentUser(user);
+
+  closeAuthModal();
+  showUserBar(user);
+  showPayModal();
+}
+
+/* ══ LOGIN ══ */
+function doLogin() {
+  var email = document.getElementById('login-email').value.trim().toLowerCase();
+  var pass  = document.getElementById('login-pass').value;
+  var err   = document.getElementById('login-err');
+
+  if (!email) { err.textContent = '❌ Please enter your email'; return; }
+  if (!pass)  { err.textContent = '❌ Please enter your password'; return; }
+
+  var db   = getDB();
+  var user = db[email];
+
+  if (!user)                          { err.textContent = '❌ No account found. Please sign up first!'; return; }
+  if (user.pass !== hashPass(pass))   { err.textContent = '❌ Incorrect password. Please try again'; return; }
+
+  setCurrentUser(user);
+  closeAuthModal();
+  showUserBar(user);
+
+  if (user.paid) {
+    doUnlock(false);
+  } else {
+    showPayModal();
+  }
+}
+
+/* ══ LOGOUT ══ */
+function doLogout() {
+  clearCurrentUser();
+  document.getElementById('user-topbar').style.display = 'none';
+  location.reload();
+}
+
+/* ══ USER TOPBAR ══ */
+function showUserBar(user) {
+  var tb = document.getElementById('user-topbar');
+  document.getElementById('user-topbar-name').textContent = '👤 ' + user.name;
+  tb.style.display = 'flex';
+}
+
+/* ══ PAYMENT MODAL ══ */
+function showPayModal() {
+  document.getElementById('pay-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closePayModal() {
+  document.getElementById('pay-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ══ RAZORPAY ══ */
+function startPayment() {
+  var user = getCurrentUser();
+  if (!user) { closePayModal(); openAuthModal(); return; }
+
+  var options = {
+    key: RZP_KEY,
+    amount: PRICE,
+    currency: 'INR',
+    name: 'Ecom Adii',
+    description: 'Digital Money Blueprint — Full Access',
+    prefill: { name: user.name, email: user.email },
+    theme: { color: '#f5c842' },
+    handler: function(response) {
+      /* Mark user as paid in DB + session */
+      var db = getDB();
+      if (db[user.email]) {
+        db[user.email].paid = true;
+        db[user.email].paymentId = response.razorpay_payment_id;
+        db[user.email].paidAt = Date.now();
+        saveDB(db);
+      }
+      user.paid = true;
+      user.paymentId = response.razorpay_payment_id;
+      setCurrentUser(user);
+
+      closePayModal();
+      document.getElementById('success-msg').textContent =
+        'Full guide unlocked, ' + user.name + '! All chapters and AI prompts are now available.';
+      document.getElementById('success-screen').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    },
+    modal: { ondismiss: function() {} }
+  };
+  var rzp = new Razorpay(options);
+  rzp.on('payment.failed', function(r) {
+    alert('Payment failed. Please try again.\nReason: ' + r.error.description);
+  });
+  rzp.open();
+}
+
+/* ══ UNLOCK ══ */
+function unlockAll() {
+  document.getElementById('success-screen').classList.remove('open');
+  document.body.style.overflow = '';
+  doUnlock(true);
+}
+
+function doUnlock(scroll) {
+  if (locked) {
+    locked.querySelectorAll('.locked-blur').forEach(function(el) {
+      el.classList.remove('locked-blur');
+    });
+    locked.classList.add('unlocked');
+  }
+  if (bar) bar.classList.remove('visible');
+  var s = document.createElement('style');
+  s.textContent = '#locked-content::after{display:none!important}';
+  document.head.appendChild(s);
+  if (scroll) {
+    var ch2 = document.getElementById('ch2');
+    if (ch2) setTimeout(function(){ ch2.scrollIntoView({behavior:'smooth'}); }, 300);
+  }
+}
+
+/* ══ BLOCK PROMPTS if not paid ══ */
+var _origToggle = window.togglePrompts;
+window.togglePrompts = function(btn, id) {
+  var user = getCurrentUser();
+  if (!user || !user.paid) { openAuthModal(); return; }
+  if (_origToggle) _origToggle(btn, id);
+};
+</script>
+
+</body>
+</html>
