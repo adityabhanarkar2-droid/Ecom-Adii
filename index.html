@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Skyline Realty creates immersive luxury real estate tours with a 3D scroll experience." />
+    <title>Skyline Realty | 3D Estate Experiences</title>
+    <style>
+      :root {
+        color: #eef4ff;
+        background: #08111f;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        scroll-behavior: smooth;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; overflow-x: hidden; }
+      a { color: inherit; text-decoration: none; }
+      main { min-height: 100vh; background: radial-gradient(circle at 20% 0%, #23466b 0, transparent 28rem), linear-gradient(135deg, #07101d, #111827 52%, #27190e); }
+
+      .panel { padding: clamp(2rem, 6vw, 6rem); position: relative; }
+      .nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 5rem; }
+      .nav div { display: flex; gap: clamp(1rem, 3vw, 2.5rem); color: #c8d4e4; }
+      .brand, .eyebrow, .scroll-cue { display: inline-flex; align-items: center; gap: .5rem; }
+      .brand { font-weight: 800; letter-spacing: -.03em; }
+      .brand span { color: #f8c66d; }
+
+      .hero { min-height: 100vh; perspective: 1200px; }
+      .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(22rem, .9fr); align-items: center; gap: clamp(2rem, 8vw, 8rem); }
+      .hero-copy { transform: translateZ(70px); }
+      .eyebrow { color: #f8c66d; font-weight: 800; text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; }
+      h1, h2, h3, p { margin-top: 0; }
+      h1 { font-size: clamp(3.5rem, 9vw, 8.5rem); line-height: .86; letter-spacing: -.08em; max-width: 11ch; }
+      h2 { font-size: clamp(2.25rem, 5vw, 5.2rem); line-height: .92; letter-spacing: -.06em; max-width: 12ch; }
+      .lede { color: #c8d4e4; font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.7; max-width: 42rem; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+      .button { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 1rem 1.35rem; font-weight: 800; display: inline-flex; align-items: center; gap: .5rem; backdrop-filter: blur(18px); }
+      .primary { background: linear-gradient(135deg, #f8c66d, #f07f4f); color: #1d1206; box-shadow: 0 1rem 3rem rgba(240,127,79,.28); }
+      .ghost { background: rgba(255,255,255,.08); }
+
+      .scene { height: min(72vw, 42rem); min-height: 28rem; display: grid; place-items: center; transform-style: preserve-3d; animation: floatScene 8s ease-in-out infinite; }
+      .house-3d { width: 14rem; height: 14rem; position: relative; transform-style: preserve-3d; transform: rotateX(-18deg) rotateY(38deg); animation: rotateHouse linear both; animation-timeline: scroll(root); }
+      .face { position: absolute; inset: 0; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.22); background: linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,.06)); box-shadow: inset 0 0 4rem rgba(255,255,255,.08); backdrop-filter: blur(12px); }
+      .front { transform: translateZ(7rem); font-size: 5rem; color: #f8c66d; }
+      .back { transform: rotateY(180deg) translateZ(7rem); }
+      .left { transform: rotateY(-90deg) translateZ(7rem); }
+      .right { transform: rotateY(90deg) translateZ(7rem); }
+      .top { transform: rotateX(90deg) translateZ(7rem); background: rgba(248,198,109,.32); }
+      .bottom { transform: rotateX(-90deg) translateZ(7rem); }
+      .orbit { position: absolute; border: 1px solid rgba(248,198,109,.4); border-radius: 50%; transform: rotateX(70deg); }
+      .orbit-one { width: 26rem; height: 26rem; }
+      .orbit-two { width: 34rem; height: 34rem; transform: rotateX(70deg) rotateZ(35deg); }
+      .shadow { width: 18rem; height: 4rem; border-radius: 50%; background: rgba(0,0,0,.35); filter: blur(24px); transform: translateY(11rem) rotateX(75deg); }
+      .scroll-cue { color: #9fb0c7; position: absolute; left: 50%; bottom: 2rem; transform: translateX(-50%); }
+
+      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .stat { padding: 2rem; border-radius: 2rem; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); }
+      .stat strong { display: block; font-size: clamp(2rem, 6vw, 4rem); letter-spacing: -.06em; }
+      .stat span, .property-copy p, .property-copy span, .steps p, .contact p { color: #c8d4e4; }
+
+      .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 2rem; }
+      .property-stack { display: grid; gap: 2rem; perspective: 1400px; }
+      .property-card { min-height: 25rem; display: grid; grid-template-columns: 1fr 1.2fr auto; align-items: center; gap: 2rem; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 2.5rem; background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.04)); border: 1px solid rgba(255,255,255,.14); transform-style: preserve-3d; transform: rotateX(8deg) translateZ(calc(var(--i) * 18px)); position: sticky; top: 2rem; box-shadow: 0 2rem 5rem rgba(0,0,0,.28); }
+      .property-card.gold { --accent: #f8c66d; }
+      .property-card.green { --accent: #82d49f; }
+      .property-card.blue { --accent: #8cc9ff; }
+      .property-model { position: relative; width: 15rem; height: 15rem; transform: rotateX(62deg) rotateZ(-36deg); transform-style: preserve-3d; }
+      .tower, .roof { position: absolute; background: linear-gradient(135deg, var(--accent), rgba(255,255,255,.18)); border: 1px solid rgba(255,255,255,.2); box-shadow: 1rem 1rem 2rem rgba(0,0,0,.25); }
+      .tower { width: 4rem; height: 4rem; transform-style: preserve-3d; }
+      .tower-one { left: 2rem; top: 6rem; transform: translateZ(5rem); }
+      .tower-two { left: 7rem; top: 4rem; transform: translateZ(8rem); }
+      .tower-three { left: 5rem; top: 9rem; transform: translateZ(3rem); }
+      .roof { width: 11rem; height: 7rem; left: 2rem; top: 4rem; transform: translateZ(.5rem); opacity: .34; }
+      .property-copy h3 { font-size: clamp(2rem, 4vw, 4rem); letter-spacing: -.06em; margin-bottom: .75rem; }
+      .property-copy p { display: flex; gap: .35rem; align-items: center; }
+      .property-card strong { font-size: clamp(1.5rem, 4vw, 3rem); color: var(--accent); }
+
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .steps article { min-height: 18rem; padding: 2rem; border-radius: 2rem; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); }
+      .steps span { color: #f8c66d; font-weight: 900; }
+      .contact { display: flex; align-items: center; justify-content: space-between; gap: 2rem; min-height: 50vh; background: radial-gradient(circle at 80% 40%, rgba(248,198,109,.22), transparent 26rem); }
+
+      @keyframes rotateHouse { to { transform: rotateX(-18deg) rotateY(398deg) rotateZ(8deg); } }
+      @keyframes floatScene { 50% { transform: translateY(-1rem) rotateX(2deg); } }
+
+      @media (max-width: 860px) {
+        .nav, .section-heading, .contact { align-items: flex-start; flex-direction: column; }
+        .hero-grid, .property-card, .steps, .stats { grid-template-columns: 1fr; }
+        .nav div { flex-wrap: wrap; }
+        .property-card { position: relative; top: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero panel">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="#top"><span aria-hidden="true">▰</span> Skyline Realty</a>
+          <div>
+            <a href="#properties">Properties</a>
+            <a href="#process">Process</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid" id="top">
+          <div class="hero-copy">
+            <p class="eyebrow">✦ Immersive estate discovery</p>
+            <h1>Scroll through real estate in cinematic 3D.</h1>
+            <p class="lede">Explore curated homes as layered architecture, neighborhood context, and buying confidence unfold with every scroll.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#properties">Tour listings <span aria-hidden="true">→</span></a>
+              <a class="button ghost" href="#process">How it works</a>
+            </div>
+          </div>
+
+          <div class="scene" aria-label="Abstract 3D luxury home model">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="house-3d">
+              <div class="face front">⌂</div>
+              <div class="face back"></div>
+              <div class="face left"></div>
+              <div class="face right"></div>
+              <div class="face top"></div>
+              <div class="face bottom"></div>
+            </div>
+            <div class="shadow"></div>
+          </div>
+        </div>
+        <div class="scroll-cue">⌄ Scroll to rotate the market</div>
+      </section>
+
+      <section class="stats panel" aria-label="Company highlights">
+        <div class="stat"><strong>124</strong><span>premium listings</span></div>
+        <div class="stat"><strong>$980M</strong><span>portfolio value</span></div>
+        <div class="stat"><strong>18</strong><span>global markets</span></div>
+      </section>
+
+      <section class="properties panel" id="properties">
+        <div class="section-heading">
+          <p class="eyebrow">Featured homes</p>
+          <h2>Listings with depth, motion, and story.</h2>
+        </div>
+        <div class="property-stack" id="property-stack"></div>
+      </section>
+
+      <section class="process panel" id="process">
+        <div class="section-heading">
+          <p class="eyebrow">Guided buying</p>
+          <h2>From first scroll to signed offer.</h2>
+        </div>
+        <div class="steps">
+          <article><span>01</span><h3>Discover</h3><p>Interactive spatial cards reveal lifestyle fit, amenities, and investment signals.</p></article>
+          <article><span>02</span><h3>Compare</h3><p>Shortlist homes by neighborhood, finish quality, and long-term appreciation potential.</p></article>
+          <article><span>03</span><h3>Close</h3><p>Dedicated advisors coordinate tours, due diligence, and private-market opportunities.</p></article>
+        </div>
+      </section>
+
+      <section class="contact panel" id="contact">
+        <div>
+          <p class="eyebrow">✓ Private consultations</p>
+          <h2>Ready to tour your next address?</h2>
+          <p>Tell us your target lifestyle and we will prepare a bespoke 3D shortlist.</p>
+        </div>
+        <a class="button primary" href="mailto:hello@skylinerealty.example">Book a strategy call</a>
+      </section>
+    </main>
+
+    <script>
+      const properties = [
+        {
+          name: 'Aurum Penthouse',
+          location: 'Downtown Marina',
+          price: '$4.8M',
+          detail: 'Glass-wrapped residence with private sky garden and marina views.',
+          tone: 'gold',
+        },
+        {
+          name: 'Cedar Ridge Villa',
+          location: 'North Hills',
+          price: '$3.2M',
+          detail: 'Warm stone villa surrounded by oak trees, wellness wing, and infinity pool.',
+          tone: 'green',
+        },
+        {
+          name: 'Noir Loft House',
+          location: 'Arts District',
+          price: '$2.1M',
+          detail: 'Industrial-luxe home with double-height studio and rooftop cinema.',
+          tone: 'blue',
+        },
+      ];
+
+      const stack = document.querySelector('#property-stack');
+      const html = properties.map((property, index) => `
+        <article class="property-card ${property.tone}" style="--i: ${index}">
+          <div class="property-model" aria-hidden="true">
+            <span class="tower tower-one"></span>
+            <span class="tower tower-two"></span>
+            <span class="tower tower-three"></span>
+            <span class="roof"></span>
+          </div>
+          <div class="property-copy">
+            <p>⌖ ${property.location}</p>
+            <h3>${property.name}</h3>
+            <span>${property.detail}</span>
+          </div>
+          <strong>${property.price}</strong>
+        </article>
+      `).join('');
+
+      stack.innerHTML = html;
+    </script>
+  </body>
+</html>

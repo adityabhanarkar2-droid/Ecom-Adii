@@ -1,0 +1,11 @@
+{
+  "name": "real-estate-3d-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free single-file 3D scrollable real estate landing page.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {}
+}
